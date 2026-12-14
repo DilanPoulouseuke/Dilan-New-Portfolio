@@ -1,0 +1,1838 @@
+diff --git a/About.html b/About.html
+index f835ee7..9a3416f 100644
+--- a/About.html
++++ b/About.html
+@@ -1,91 +1,58 @@
+-<!DOCTYPE HTML>
+-<html>
+-	<head>
+-		<title>DILAN - ABOUT</title>
+-		<meta charset="utf-8" />
+-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+-		<link rel="stylesheet" href="assets/css/main.css" />
+-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+-		<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+-		<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+-		<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+-		<link rel="manifest" href="site.webmanifest">
+-	</head>
+-	<body class="is-preload">
+-<!-- Header -->
+-<div id="wrapper">
+-
+-	<!-- Header -->
+-		<header id="header" class="alt">
+-			<div class="logo"><span class="glitch" data-glitch="About Me">About Me </span></div>
+-			<p>Learn Stuff Make Stuff.</p>
+-		</header>
+-	<!-- Nav -->
+-	<header id="Header" >
+-		<nav id="nav">
+-			<ul>
+-				<li><a href="index.html" class="active">HOME</a></li>						</ul>
+-			</nav>
++<!DOCTYPE html>
++<html lang="en" data-theme="dark">
++<head>
++	<meta charset="utf-8" />
++	<meta name="viewport" content="width=device-width, initial-scale=1" />
++	<title>About | Dilan P</title>
++	<meta name="description" content="Dilan P - portfolio covering AI, web development, cloud computing, operating systems and data engineering projects." />
++	<meta name="theme-color" content="#0d0e11" />
++	<meta property="og:title" content="Dilan P | Portfolio" />
++	<meta property="og:description" content="AI, web development, cloud, operating systems and data engineering projects." />
++	<meta property="og:type" content="website" />
++	<link rel="preconnect" href="https://fonts.googleapis.com" />
++	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
++	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" />
++	<link rel="stylesheet" href="assets/css/site.css" />
++	<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
++	<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
++	<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
++	<link rel="manifest" href="site.webmanifest" />
++	<script src="assets/js/site.js"></script>
++</head>
++<body>
++<header class="site-nav">
++		<div class="container">
++			<a class="brand" href="index.html">DILAN</a>
++			<ul class="nav-links">
++				<li><a href="index.html?open=about">About</a></li>
++				<li><a href="index.html?open=field">Field</a></li>
++				<li><a href="index.html?open=skills">Skills</a></li>
++				<li><a href="index.html?open=projects">Projects</a></li>
++				<li><a href="index.html?open=writing">Writing</a></li>
++				<li><a href="index.html?open=contact">Contact</a></li>
++				<li><button class="theme-toggle" type="button" aria-label="Switch theme"></button></li>
++			</ul>
++		</div>
+ 	</header>
+-
+-	<br>
+-	<div id="main">
+-
+-	<!-- Content -->
+-		<section id="content" class="main">
+-            <div class="content">
+-                <header class="major">
+-                    <h2>About Me</h2>
+-                </header>
+-            </div>
+-            <p>After spending years searching for meaning in every detail and logic behind every occurrence, diving into the pages of philosophical works by Seneca, Nietzsche, Epictetus, and delving into psychological insights from Dostoevsky, I realized the answer wasn't found in intricate philosophies, but in one of the first cartoons I watched or anyone watched in their life, Dragon Ball.<span class="image right"><img src="images/FXSaRjpWYAEuRMu.jpg" alt="" /></span>  </p><u>Work well, Study well, Play well, Eat well, Rest well</u> <br><p>And you see that's the Turtle Master Roshi's way, Which struck a chord with me and became a serious mantra in my life.</p>
+-            <span class="image left"><img src="images/tumblr_inline_pko2c01IOg1r15usg_640.jpg" alt="" /></span> <p>This made me Learn stuff and Make stuff, that is all I do as the most exciting thing anyone can do is show the ropes of how they did what they did with the knowledge gained. I go out to learn stuff which fascinates me, I ask doubts to everyone on the field even if it's an offline or online reddit community. When I feel like I learned something on one field I do something on that field and move onto the next. So it's always learning something and making something for me. There are a lot of resources in this world that make you gain knowledge, so out of interest what catches my eye I learn through the different of source formats such as from blog posts to videos to podcasts to some random comment on online community platforms explaining how it's done.</p>
+-            <p>With study and work behind me, 'playing well' means indulging in non-technical activities like hobbies. <span class="image right"><img src="images/6M6cru.gif" alt=""></span>I find joy in what some might consider mundane; I transform ordinary activities into sources of fun. I do most of the boring things as fun  which other people see it as boring, I immerse myself in reading novels, especially sci-fi, although I explore various genres. Delving into the histories of different heroes also captivates me. Additionally, I enjoy watching movies and TV shows, and I even write reviews on my Letterboxd account. For physical activity, swimming and driving help keep my mind sharp.</p> 
+-            <p>As of everyone have been in love with their rest as I am too. sleep, rest are the most human thing everyone do in their life without any motivation or reading philosopies. There is no understanding or finding meaning in sleep,<span class="image left"><img src="images/guts_from_berserk_sleeping.jpg" alt=""></span>it's just sleep. On another hand Eating the right food keeps you health and that's what I do and maybe you should too. </p>
++<main id="main"><section class="page-title"><div class="container"><p class="eyebrow">Learn stuff. Make stuff.</p><h1 style="font-size:clamp(2rem,5vw,3.2rem)">About</h1></div></section>
++<section><div class="container article">
++            
++            <p>After spending years searching for meaning in every detail and logic behind every occurrence, diving into the pages of philosophical works by Seneca, Nietzsche, Epictetus, and delving into psychological insights from Dostoevsky, I realized the answer wasn't found in intricate philosophies, but in one of the first cartoons I watched or anyone watched in their life, Dragon Ball.<img src="images/FXSaRjpWYAEuRMu.jpg" alt="Dragon Ball artwork" loading="lazy" style="max-width:260px;border-radius:12px;margin:1rem 0" />  </p><u>Work well, Study well, Play well, Eat well, Rest well</u> <br><p>And you see that's the Turtle Master Roshi's way, Which struck a chord with me and became a serious mantra in my life.</p>
++            <img src="images/tumblr_inline_pko2c01IOg1r15usg_640.jpg" alt="Master Roshi from Dragon Ball" loading="lazy" style="max-width:260px;border-radius:12px;margin:1rem 0" /> <p>This made me Learn stuff and Make stuff, that is all I do as the most exciting thing anyone can do is show the ropes of how they did what they did with the knowledge gained. I go out to learn stuff which fascinates me, I ask doubts to everyone on the field even if it's an offline or online reddit community. When I feel like I learned something on one field I do something on that field and move onto the next. So it's always learning something and making something for me. There are a lot of resources in this world that make you gain knowledge, so out of interest what catches my eye I learn through the different of source formats such as from blog posts to videos to podcasts to some random comment on online community platforms explaining how it's done.</p>
++            <p>With study and work behind me, 'playing well' means indulging in non-technical activities like hobbies. <img src="images/6M6cru.gif" alt="Animated hobby illustration" loading="lazy" style="max-width:260px;border-radius:12px;margin:1rem 0" />I find joy in what some might consider mundane; I transform ordinary activities into sources of fun. I do most of the boring things as fun  which other people see it as boring, I immerse myself in reading novels, especially sci-fi, although I explore various genres. Delving into the histories of different heroes also captivates me. Additionally, I enjoy watching movies and TV shows, and I even write reviews on my Letterboxd account. For physical activity, swimming and driving help keep my mind sharp.</p> 
++            <p>As of everyone have been in love with their rest as I am too. sleep, rest are the most human thing everyone do in their life without any motivation or reading philosophies. There is no understanding or finding meaning in sleep,<img src="images/guts_from_berserk_sleeping.jpg" alt="Guts from Berserk sleeping" loading="lazy" style="max-width:260px;border-radius:12px;margin:1rem 0" />it's just sleep. On another hand Eating the right food keeps you health and that's what I do and maybe you should too. </p>
+             <p>That's all about me and these stuff are the basic routine of my life. </p>
+-		</section>
+-
+-</div>
+-
+-
+-
+-				<!-- Footer -->
+-				<footer id="footer">
+-					<section>
+-                        <h2>Projects articulated by me</h2>
+-                        <p>As an enthusiastic individual, I've contributed to a wide array of disciplines. I've navigated through various technologies and discoveries, continually expanding my knowledge and skills.</p>
+-                        <ul class="actions">
+-                            <li><a href="projects.html" class="button">Learn More about Projects</a></li>
+-                        </ul>
+-                    </section>
+-					<section>
+-						<h2>Contact ?</h2>
+-						<dl class="alt">
+-							<dt>Phone</dt>
+-							<dd>(+91) 63797 61756</dd>
+-							<dt>Email</dt>
+-							<dd><a href="https://mail.google.com/mail/u/0/?fs=1&to=dilanpoulouseuke@gmail.com&tf=cm">dilanpoulouseuke@gmail.com</a></dd>
+-						</dl>
+-						<ul class="icons">
+-							<li><a href="https://github.com/Dilan-16/" class="icon brands fa-github alt"><span class="label">GitHub</span></a></li>
+-							<li><a href="https://www.linkedin.com/in/dilan-p-39496a1b6/" class="icon brands fa-linkedin alt"><span class="label">Linkedin</span></a></li>
+-							<li><a href="https://www.instagram.com/dilan_x_fernando/" class="icon brands fa-instagram alt"><span class="label">Instagram</span></a></li>
+-							<li><a href="https://hunterblog.netlify.app/" class="icon brands fa-dribbble alt"><span class="label">Blog</span></a></li>
+-						</ul>
+-					</section>
+-						<p class="copyright">&copy; DILAN 2024</p>
+-					</footer>
+-
+-			</div>
+-
+-		<!-- Scripts -->
+-			<script src="assets/js/jquery.min.js"></script>
+-			<script src="assets/js/jquery.scrollex.min.js"></script>
+-			<script src="assets/js/jquery.scrolly.min.js"></script>
+-			<script src="assets/js/browser.min.js"></script>
+-			<script src="assets/js/breakpoints.min.js"></script>
+-			<script src="assets/js/util.js"></script>
+-			<script src="assets/js/main.js"></script>
+-
+-	</body>
+-</html>
+\ No newline at end of file
++		</div></section></main>
++<footer class="site-footer">
++		<div class="container">
++			<span>&copy; DILAN 2026</span>
++			<ul class="socials">
++				<li><a href="https://github.com/Dilan-16/">GitHub</a></li>
++				<li><a href="https://www.linkedin.com/in/dilan-p-39496a1b6/">LinkedIn</a></li>
++				<li><a href="https://www.instagram.com/dilan_x_fernando/">Instagram</a></li>
++				<li><a href="https://hunterblog.netlify.app/">Blog</a></li>
++			</ul>
++		</div>
++	</footer>
++</body>
++</html>
+diff --git a/Field.html b/Field.html
+index 2a0018d..c5919c4 100644
+--- a/Field.html
++++ b/Field.html
+@@ -1,109 +1,71 @@
+-<!DOCTYPE HTML>
+-<html>
+-	<head>
+-		<title>DILAN - FIELD OF KNOWLEDGE</title>
+-		<meta charset="utf-8" />
+-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+-		<link rel="stylesheet" href="assets/css/main.css" />
+-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+-		<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+-		<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+-		<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+-		<link rel="manifest" href="site.webmanifest">
+-	</head>
+-	<body class="is-preload">
+-
+-		<!-- Wrapper -->
+-			<div id="wrapper">
+-
+-				<header id="header" class="alt">
+-					<div class="logo"><span class="glitch"  data-glitch="field of knowledge">FIELD OF KNOWLEDGE</span></div>
+-					<p>Learn Stuff.</p>
+-				</header>
+-			<!-- Nav -->
+-			<header id="Header" >
+-				<nav id="nav">
+-					<ul>
+-						<li><a href="index.html" class="active">HOME</a></li>
+-					</ul>
+-					</nav>
+-			</header>
+-				<!-- Main -->
+-					<div id="main">
+-
+-						<!-- Content -->
+-							<section id="content" class="main">
++<!DOCTYPE html>
++<html lang="en" data-theme="dark">
++<head>
++	<meta charset="utf-8" />
++	<meta name="viewport" content="width=device-width, initial-scale=1" />
++	<title>Field of knowledge | Dilan P</title>
++	<meta name="description" content="Dilan P - portfolio covering AI, web development, cloud computing, operating systems and data engineering projects." />
++	<meta name="theme-color" content="#0d0e11" />
++	<meta property="og:title" content="Dilan P | Portfolio" />
++	<meta property="og:description" content="AI, web development, cloud, operating systems and data engineering projects." />
++	<meta property="og:type" content="website" />
++	<link rel="preconnect" href="https://fonts.googleapis.com" />
++	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
++	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" />
++	<link rel="stylesheet" href="assets/css/site.css" />
++	<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
++	<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
++	<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
++	<link rel="manifest" href="site.webmanifest" />
++	<script src="assets/js/site.js"></script>
++</head>
++<body>
++<header class="site-nav">
++		<div class="container">
++			<a class="brand" href="index.html">DILAN</a>
++			<ul class="nav-links">
++				<li><a href="index.html?open=about">About</a></li>
++				<li><a href="index.html?open=field">Field</a></li>
++				<li><a href="index.html?open=skills">Skills</a></li>
++				<li><a href="index.html?open=projects">Projects</a></li>
++				<li><a href="index.html?open=writing">Writing</a></li>
++				<li><a href="index.html?open=contact">Contact</a></li>
++				<li><button class="theme-toggle" type="button" aria-label="Switch theme"></button></li>
++			</ul>
++		</div>
++	</header>
++<main id="main"><section class="page-title"><div class="container"><p class="eyebrow">Learn stuff.</p><h1 style="font-size:clamp(2rem,5vw,3.2rem)">Field of knowledge</h1></div></section>
++<section><div class="container article">
+ 								<p>I've spent years honing my craft in the software development world, working across various domains and tackling a multitude of challenges through triel and error.</p>
+-								<header class="major">
+-									<h2>Artificial Intelligence</h2>
+-								</header>
++								<h2>Artificial Intelligence</h2>
+ 								<p>I've blended my love for AI with solid software skills, Teamed up with great folks on exciting ventures, learning plenty and delivering successful outcomes. Whether it's fine-tuning code for efficiency or brainstorming clever solutions, I find joy in the creative process and seeing projects come together. My journey has given me a diverse toolkit and a sharp eye for detail, ensuring I deliver top-notch AI solutions that go beyond expectations.</p>
+ 								
+-								<header class="major">
+-									<h2>Web Devlopment</h2>
+-								</header>
++								<h2>Web Development</h2>
+ 								<p>From crafting sleek user interfaces to architecting robust backend systems, I've been fortunate to blend my passion for design with my expertise in engineering.</p>
+ 								<p> Along the way, I've had the opportunity to contribute to some exciting projects and collaborate with talented teams, resulting in successful outcomes and valuable lessons learned. Whether it's optimizing code for performance or brainstorming innovative solutions to complex problems.</p>
+ 								<p>I thrive on the creative process and the satisfaction of seeing a project come to fruition. My journey in this web devlopment has equipped me with a diverse skill set and a keen eye for detail, allowing me to deliver high-quality software that not only meets but exceeds expectations.</p> 
+ 								
+-								<header class="major">
+-									<h2>Cloud Computing</h2>
+-								</header>
++								<h2>Cloud Computing</h2>
+ 								<p>As a fresher in the field of cloud computing, Through coursework, hands-on projects, I've gained foundational knowledge in cloud platforms such as AWS, Azure, and Google Cloud Platform. From setting up virtual machines to deploying applications in the cloud, I've learned the basics of cloud infrastructure and services. I'm eager to continue learning and growing in this field as a sidequest, applying my passion for technology to tackle new challenges and make meaningful contributions to the evolving landscape of cloud. <br> Not just stopping with the cloud architecture but rather growing my knowledge on the edge computing too. </p>
+ 								
+-								<header class="major">
+-									<h2>Operating System</h2>
+-								</header>
++								<h2>Operating System</h2>
+ 								<p> As a newcomer to the realm of operating systems, I've eagerly delved into understanding the fundamental principles and intricacies that govern how computers function. I've gained hands-on experience in areas such as kernel development, file system design, and process management.</p>
+ 								<p>With a keen interest in learning the OS from the ground works, I'm excited to continue my journey in operating systems, eager to expand my skills and contribute to the evolution of this critical aspect of technology.</p>
+ 							
+-								<header class="major">
+-									<h2>Data Engineering</h2>
+-								</header>
++								<h2>Data Engineering</h2>
+ 								<p>I've embarked on a journey to explore the vast landscape of data management and analytics. I have gained a foundational understanding of data processing pipelines, Extract Transform Load workflows, and data warehousing concepts. </p>
+ 								<p>With a passion for problem-solving and a curiosity for exploring new technologies, I'm eager to further develop my expertise in data engineering, contributing to the development of innovative solutions that drive business intelligence and decision-making.</p>
+-							</section>
+-
+-					</div>
+-
+-				<!-- Footer -->
+-					<footer id="footer">
+-						<section>
+-							<h2>Projects articulated by me</h2>
+-							<p>As an enthusiastic individual, I've contributed to a wide array of disciplines. I've navigated through various technologies and discoveries, continually expanding my knowledge and skills.</p>
+-							<ul class="actions">
+-								<li><a href="projects.html" class="button">Learn More about Projects</a></li>
+-							</ul>
+-						</section>
+-						<section>
+-							<h2>Contact ?</h2>
+-							<dl class="alt">
+-								<dt>Phone</dt>
+-								<dd>(+91) 63797 61756</dd>
+-								<dt>Email</dt>
+-								<dd><a href="https://mail.google.com/mail/u/0/?fs=1&to=dilanpoulouseuke@gmail.com&tf=cm">dilanpoulouseuke@gmail.com</a></dd>
+-							</dl>
+-							<ul class="icons">
+-								<li><a href="https://github.com/Dilan-16/" class="icon brands fa-github alt"><span class="label">GitHub</span></a></li>
+-								<li><a href="https://www.linkedin.com/in/dilan-p-39496a1b6/" class="icon brands fa-linkedin alt"><span class="label">Linkedin</span></a></li>
+-								<li><a href="https://www.instagram.com/dilan_x_fernando/" class="icon brands fa-instagram alt"><span class="label">Instagram</span></a></li>
+-								<li><a href="https://hunterblog.netlify.app/" class="icon brands fa-dribbble alt"><span class="label">Blog</span></a></li>
+-							</ul>
+-						</section>
+-					
+-						<p class="copyright">&copy; DILAN 2024</p>
+-					</footer>
+-
+-			</div>
+-
+-		<!-- Scripts -->
+-			<script src="assets/js/jquery.min.js"></script>
+-			<script src="assets/js/jquery.scrollex.min.js"></script>
+-			<script src="assets/js/jquery.scrolly.min.js"></script>
+-			<script src="assets/js/browser.min.js"></script>
+-			<script src="assets/js/breakpoints.min.js"></script>
+-			<script src="assets/js/util.js"></script>
+-			<script src="assets/js/main.js"></script>
+-
+-	</body>
+-</html>
+\ No newline at end of file
++							</div></section></main>
++<footer class="site-footer">
++		<div class="container">
++			<span>&copy; DILAN 2026</span>
++			<ul class="socials">
++				<li><a href="https://github.com/Dilan-16/">GitHub</a></li>
++				<li><a href="https://www.linkedin.com/in/dilan-p-39496a1b6/">LinkedIn</a></li>
++				<li><a href="https://www.instagram.com/dilan_x_fernando/">Instagram</a></li>
++				<li><a href="https://hunterblog.netlify.app/">Blog</a></li>
++			</ul>
++		</div>
++	</footer>
++</body>
++</html>
+diff --git a/assets/css/os.css b/assets/css/os.css
+new file mode 100644
+index 0000000..4ba1161
+--- /dev/null
++++ b/assets/css/os.css
+@@ -0,0 +1,163 @@
++/* DilanOS - portfolio as a desktop */
++:root {
++	--bg1: #0b0c10; --bg2: #1a1230; --glow: #ff6b3d;
++	--panel: rgba(22, 24, 32, .82); --panel-solid: #171a22;
++	--line: rgba(255, 255, 255, .12); --text: #eceef3; --muted: #9aa1ae;
++	--accent: #ff6b3d; --accent-2: #ffb86b; --ok: #5be0a0;
++	--mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
++	--sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
++	--head: "Space Grotesk", "Inter", system-ui, sans-serif;
++	color-scheme: dark;
++}
++:root[data-theme="light"] {
++	--bg1: #f4efe8; --bg2: #ffd9c4; --glow: #e24a17;
++	--panel: rgba(255, 255, 255, .85); --panel-solid: #ffffff;
++	--line: rgba(0, 0, 0, .12); --text: #1b1c20; --muted: #5f6470;
++	--accent: #e24a17; --accent-2: #b8570c; --ok: #12875a;
++	color-scheme: light;
++}
++* { box-sizing: border-box; }
++html, body { height: 100%; margin: 0; }
++body {
++	font: 400 .98rem/1.65 var(--sans); color: var(--text); overflow: hidden;
++	background:
++		radial-gradient(900px 600px at 80% 10%, color-mix(in srgb, var(--glow) 22%, transparent), transparent 60%),
++		radial-gradient(800px 600px at 10% 90%, color-mix(in srgb, var(--bg2) 90%, transparent), transparent 60%),
++		var(--bg1);
++	-webkit-font-smoothing: antialiased;
++}
++body::before { /* faint grid */
++	content: ""; position: fixed; inset: 0; pointer-events: none; opacity: .5;
++	background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
++	background-size: 56px 56px; mask-image: radial-gradient(ellipse at center, #000 20%, transparent 75%);
++}
++a { color: var(--accent); }
++:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
++h1, h2, h3 { font-family: var(--head); letter-spacing: -.02em; line-height: 1.15; margin: 0 0 .5em; }
++p { margin: 0 0 .9em; }
++button { font: inherit; color: inherit; }
++
++/* Menu bar */
++#menubar {
++	position: fixed; top: 0; left: 0; right: 0; height: 34px; z-index: 5000;
++	display: flex; align-items: center; justify-content: space-between; padding: 0 14px;
++	background: var(--panel); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); font-size: .82rem;
++}
++#menubar .logo { font: 700 .95rem var(--head); letter-spacing: .12em; }
++#menubar .logo b { color: var(--accent); }
++#menubar .right { display: flex; gap: 14px; align-items: center; color: var(--muted); font-family: var(--mono); font-size: .78rem; }
++#menubar button { background: none; border: 0; cursor: pointer; color: var(--muted); padding: 2px 6px; border-radius: 6px; }
++#menubar button:hover { color: var(--text); background: var(--line); }
++
++/* Desktop */
++#desktop { position: fixed; inset: 34px 0 0 0; }
++#hero { position: absolute; left: 150px; bottom: 16vh; max-width: min(560px, 80vw); pointer-events: none; }
++#hero .eyebrow { font: 600 .72rem var(--mono); letter-spacing: .2em; color: var(--accent); text-transform: uppercase; }
++#hero h1 { font-size: clamp(2.4rem, 7vw, 5.2rem); margin: .2em 0 .25em; }
++#hero h1 span { color: var(--accent); }
++#hero p { color: var(--muted); font-size: clamp(1rem, 1.8vw, 1.2rem); max-width: 42ch; }
++#hero kbd { font: .75rem var(--mono); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; color: var(--text); }
++
++#icons { position: absolute; top: 18px; left: 18px; display: grid; gap: 6px; grid-auto-flow: row; }
++.icon-btn {
++	width: 88px; background: none; border: 1px solid transparent; border-radius: 12px; cursor: pointer;
++	display: grid; justify-items: center; gap: 4px; padding: 10px 4px; font-size: .78rem; color: var(--text);
++}
++.icon-btn:hover, .icon-btn:focus-visible { background: var(--line); border-color: var(--line); }
++.icon-btn .glyph { font-size: 1.9rem; filter: drop-shadow(0 4px 10px rgba(0,0,0,.35)); }
++
++/* Dock */
++#dock {
++	position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); z-index: 4900;
++	display: flex; gap: 6px; padding: 8px 10px; border-radius: 20px;
++	background: var(--panel); backdrop-filter: blur(16px); border: 1px solid var(--line);
++	max-width: calc(100vw - 20px); overflow-x: auto;
++}
++#dock button {
++	position: relative; width: 48px; height: 48px; flex: none; border-radius: 13px; border: 1px solid var(--line);
++	background: var(--panel-solid); font-size: 1.5rem; cursor: pointer; transition: transform .15s ease;
++}
++#dock button:hover { transform: translateY(-6px) scale(1.12); }
++#dock button.open::after {
++	content: ""; position: absolute; bottom: -6px; left: 50%; width: 5px; height: 5px; margin-left: -2.5px;
++	border-radius: 50%; background: var(--accent);
++}
++#dock button[data-tip]:hover::before {
++	content: attr(data-tip); position: absolute; bottom: 62px; left: 50%; transform: translateX(-50%); white-space: nowrap;
++	background: var(--panel-solid); border: 1px solid var(--line); padding: 2px 8px; border-radius: 8px; font-size: .72rem;
++}
++
++/* Windows */
++.win {
++	position: absolute; display: none; flex-direction: column; z-index: 10;
++	width: min(620px, calc(100vw - 24px)); max-height: calc(100vh - 140px);
++	background: var(--panel); backdrop-filter: blur(18px); border: 1px solid var(--line); border-radius: 14px;
++	box-shadow: 0 24px 70px rgba(0, 0, 0, .45); overflow: hidden;
++}
++.win.show { display: flex; animation: pop .22s ease; }
++.win.max { inset: 8px !important; width: auto !important; max-height: none; }
++.win.top { border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); }
++@keyframes pop { from { opacity: 0; transform: scale(.96) translateY(8px); } to { opacity: 1; transform: none; } }
++.titlebar {
++	display: flex; align-items: center; gap: 10px; padding: 9px 12px; cursor: grab; user-select: none; touch-action: none;
++	border-bottom: 1px solid var(--line); font: 600 .8rem var(--mono); color: var(--muted);
++}
++.titlebar:active { cursor: grabbing; }
++.titlebar .title { flex: 1; text-align: center; }
++.lights { display: flex; gap: 7px; }
++.lights button { width: 13px; height: 13px; border-radius: 50%; border: 0; cursor: pointer; padding: 0; }
++.lights .c { background: #ff5f57; } .lights .m { background: #febc2e; } .lights .x { background: #28c840; }
++.lights button:hover { filter: brightness(1.2); }
++.body { padding: 20px 22px 24px; overflow: auto; }
++.body h2 { font-size: 1.5rem; }
++.body h3 { font-size: 1.05rem; margin-top: 1.3em; }
++.muted { color: var(--muted); }
++.btn {
++	display: inline-block; padding: .55rem 1.1rem; border-radius: 999px; border: 1px solid var(--line);
++	background: none; cursor: pointer; text-decoration: none; color: var(--text); font-weight: 600; font-size: .88rem;
++}
++.btn:hover { border-color: var(--accent); }
++.btn.primary { background: var(--accent); border-color: var(--accent); color: #111; }
++.row { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
++.tags { display: flex; flex-wrap: wrap; gap: .35rem; margin: .5rem 0; }
++.tag { font: .7rem var(--mono); padding: .15rem .6rem; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
++.cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
++.card { border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; background: color-mix(in srgb, var(--panel-solid) 60%, transparent); }
++.card h3 { margin-top: 0; }
++.card p { font-size: .9rem; color: var(--muted); margin-bottom: .4em; }
++.portrait { width: 120px; height: 120px; border-radius: 16px; object-fit: cover; float: right; margin: 0 0 10px 16px; border: 1px solid var(--line); }
++.chips { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 0; list-style: none; }
++.chip { display: flex; align-items: center; gap: 8px; padding: 6px 14px 6px 8px; border: 1px solid var(--line); border-radius: 999px; font-weight: 500; }
++.chip img { width: 26px; height: 26px; border-radius: 7px; object-fit: contain; }
++.meter { display: grid; grid-template-columns: 90px 1fr; gap: 6px 12px; font: .78rem var(--mono); align-items: center; }
++form { display: grid; gap: 12px; }
++label { display: grid; gap: 4px; font-size: .78rem; color: var(--muted); font-weight: 600; }
++input, textarea { font: inherit; color: var(--text); background: color-mix(in srgb, var(--panel-solid) 70%, transparent); border: 1px solid var(--line); border-radius: 10px; padding: .65rem .85rem; width: 100%; }
++textarea { min-height: 110px; resize: vertical; }
++
++/* Terminal */
++.term { font: .84rem/1.55 var(--mono); background: #0a0b0f; color: #d7dae2; padding: 14px 16px; height: 340px; overflow: auto; }
++:root[data-theme="light"] .term { background: #14151a; }
++.term .out { white-space: pre-wrap; word-break: break-word; }
++.term .p { color: var(--ok); }
++.term .a { color: var(--accent-2); }
++.term .line { display: flex; gap: 8px; }
++.term input { flex: 1; background: none; border: 0; color: inherit; font: inherit; padding: 0; outline: none; }
++.term a { color: var(--accent-2); }
++
++/* Boot */
++#boot {
++	position: fixed; inset: 0; z-index: 9000; background: #07080b; color: #c9ccd6; padding: 8vh 7vw;
++	font: .85rem/1.7 var(--mono); overflow: hidden; transition: opacity .5s ease;
++}
++#boot.done { opacity: 0; pointer-events: none; }
++#boot .ok { color: #5be0a0; } #boot .hint { position: absolute; bottom: 5vh; color: #6a7080; }
++
++/* Mobile: windows become sheets */
++@media (max-width: 760px) {
++	#icons { display: none; }
++	.win { left: 8px !important; right: 8px; top: 8px !important; width: auto !important; max-height: calc(100vh - 120px); }
++	#hero { left: 6vw; bottom: 22vh; }
++	.portrait { width: 84px; height: 84px; }
++}
++@media (prefers-reduced-motion: reduce) { .win.show { animation: none; } #dock button { transition: none; } #boot { transition: none; } }
+diff --git a/assets/css/site.css b/assets/css/site.css
+new file mode 100644
+index 0000000..a56a02a
+--- /dev/null
++++ b/assets/css/site.css
+@@ -0,0 +1,162 @@
++/* Portfolio redesign - dark/light themes, no framework dependencies */
++:root {
++	--bg: #0d0e11;
++	--bg-2: #14161b;
++	--card: #171a20;
++	--line: #262a33;
++	--text: #e9ebf0;
++	--muted: #9aa1ae;
++	--accent: #ff6b3d;
++	--accent-2: #ffb86b;
++	--radius: 16px;
++	--max: 1080px;
++	--font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
++	--font-head: "Space Grotesk", "Inter", system-ui, sans-serif;
++	color-scheme: dark;
++}
++:root[data-theme="light"] {
++	--bg: #faf8f5;
++	--bg-2: #f1eee9;
++	--card: #ffffff;
++	--line: #e2ddd5;
++	--text: #1b1c20;
++	--muted: #5f6470;
++	--accent: #e24a17;
++	--accent-2: #b8570c;
++	color-scheme: light;
++}
++
++*, *::before, *::after { box-sizing: border-box; }
++html { scroll-behavior: smooth; scroll-padding-top: 72px; }
++body {
++	margin: 0;
++	background: var(--bg);
++	color: var(--text);
++	font: 400 1.05rem/1.7 var(--font-body);
++	-webkit-font-smoothing: antialiased;
++}
++img { max-width: 100%; height: auto; display: block; }
++a { color: var(--accent); text-decoration: none; }
++a:hover { text-decoration: underline; text-underline-offset: 3px; }
++h1, h2, h3 { font-family: var(--font-head); line-height: 1.15; margin: 0 0 .5em; letter-spacing: -.02em; }
++h1 { font-size: clamp(2.6rem, 7vw, 5rem); }
++h2 { font-size: clamp(1.7rem, 3.6vw, 2.4rem); }
++h3 { font-size: 1.2rem; }
++p { margin: 0 0 1em; }
++:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
++.container { width: min(var(--max), 100% - 2.5rem); margin-inline: auto; }
++.skip { position: absolute; left: -999px; top: 0; background: var(--accent); color: #000; padding: .6rem 1rem; z-index: 100; }
++.skip:focus { left: 0; }
++
++/* Nav */
++.site-nav {
++	position: sticky; top: 0; z-index: 50;
++	backdrop-filter: blur(12px);
++	background: color-mix(in srgb, var(--bg) 82%, transparent);
++	border-bottom: 1px solid var(--line);
++}
++.site-nav .container { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 1rem; }
++.brand { font: 700 1.25rem var(--font-head); color: var(--text); letter-spacing: .08em; }
++.brand:hover { text-decoration: none; color: var(--accent); }
++.nav-links { display: flex; gap: 1.6rem; list-style: none; margin: 0; padding: 0; align-items: center; }
++.nav-links a { color: var(--muted); font-size: .92rem; font-weight: 500; }
++.nav-links a:hover, .nav-links a[aria-current] { color: var(--text); text-decoration: none; }
++.theme-toggle {
++	background: none; border: 1px solid var(--line); color: var(--text);
++	width: 38px; height: 38px; border-radius: 50%; cursor: pointer; font-size: 1rem;
++}
++.theme-toggle:hover { border-color: var(--accent); }
++@media (max-width: 680px) { .nav-links li:not(:last-child) { display: none; } .nav-links { gap: 0; } }
++
++/* Sections */
++section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
++.eyebrow { font: 600 .8rem var(--font-body); text-transform: uppercase; letter-spacing: .16em; color: var(--accent); margin-bottom: .8rem; }
++.section-head { max-width: 640px; margin-bottom: 2.5rem; }
++.section-head p { color: var(--muted); }
++.alt-bg { background: var(--bg-2); border-block: 1px solid var(--line); }
++
++/* Hero */
++.hero { padding-top: clamp(4rem, 10vw, 8rem); }
++.hero .lead { font-size: clamp(1.1rem, 2.2vw, 1.4rem); color: var(--muted); max-width: 40ch; }
++.hero h1 span { color: var(--accent); }
++.btn-row { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.8rem; }
++.btn {
++	display: inline-block; padding: .75rem 1.4rem; border-radius: 999px; font-weight: 600; font-size: .95rem;
++	border: 1px solid var(--line); color: var(--text); background: transparent; cursor: pointer; font-family: inherit;
++}
++.btn:hover { text-decoration: none; border-color: var(--accent); }
++.btn.primary { background: var(--accent); border-color: var(--accent); color: #111; }
++.btn.primary:hover { filter: brightness(1.1); }
++
++/* About */
++.about-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; align-items: center; }
++.portrait { border-radius: var(--radius); border: 1px solid var(--line); width: 100%; max-width: 360px; margin-inline: auto; aspect-ratio: 1; object-fit: cover; }
++@media (max-width: 760px) { .about-grid { grid-template-columns: 1fr; } }
++
++/* Cards */
++.grid { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
++.card {
++	background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
++	padding: 1.6rem; display: flex; flex-direction: column; gap: .4rem;
++	transition: transform .2s ease, border-color .2s ease;
++}
++.card:hover { transform: translateY(-3px); border-color: var(--accent); }
++.card p { color: var(--muted); font-size: .96rem; margin: 0; }
++.card .icon { font-size: 1.6rem; margin-bottom: .4rem; }
++.tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: auto; padding-top: .9rem; }
++.tag { font-size: .75rem; padding: .2rem .65rem; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
++.card .links { margin-top: .8rem; font-size: .9rem; font-weight: 600; }
++
++/* Skills */
++.chips { display: flex; flex-wrap: wrap; gap: .8rem; list-style: none; padding: 0; margin: 0; }
++.chip {
++	display: flex; align-items: center; gap: .6rem; padding: .55rem 1rem .55rem .6rem;
++	background: var(--card); border: 1px solid var(--line); border-radius: 999px; font-weight: 500; font-size: .95rem;
++}
++.chip img { width: 28px; height: 28px; border-radius: 8px; object-fit: contain; }
++
++/* Writing */
++.post-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
++.post-list li { border-bottom: 1px solid var(--line); }
++.post-list a {
++	display: flex; justify-content: space-between; gap: 1rem; padding: 1.2rem .2rem; color: var(--text); font-weight: 500;
++}
++.post-list a:hover { color: var(--accent); text-decoration: none; }
++.post-list span { color: var(--muted); font-size: .9rem; font-weight: 400; }
++
++/* Contact */
++.contact-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem; }
++@media (max-width: 760px) { .contact-grid { grid-template-columns: 1fr; } }
++.contact-list { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: .6rem; }
++form { display: grid; gap: 1rem; }
++label { font-size: .85rem; font-weight: 600; color: var(--muted); display: grid; gap: .35rem; }
++input, textarea {
++	font: inherit; color: var(--text); background: var(--card); border: 1px solid var(--line);
++	border-radius: 12px; padding: .8rem 1rem; width: 100%;
++}
++input:focus, textarea:focus { outline: 2px solid var(--accent); border-color: transparent; }
++textarea { min-height: 140px; resize: vertical; }
++
++/* Footer */
++.site-footer { border-top: 1px solid var(--line); padding: 2rem 0; color: var(--muted); font-size: .9rem; }
++.site-footer .container { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
++.socials { display: flex; gap: 1.2rem; list-style: none; margin: 0; padding: 0; }
++.socials a { color: var(--muted); }
++.socials a:hover { color: var(--accent); }
++
++/* Sub-page article */
++.article { max-width: 760px; }
++.article h2 { margin-top: 2.2em; font-size: 1.7rem; }
++.article h3 { margin-top: 1.6em; }
++.article ul { padding-left: 1.2rem; }
++.article li { margin-bottom: .4rem; }
++.page-title { padding-bottom: 0; }
++
++/* Reveal on scroll */
++.reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
++.reveal.in { opacity: 1; transform: none; }
++@media (prefers-reduced-motion: reduce) {
++	html { scroll-behavior: auto; }
++	.reveal { opacity: 1; transform: none; transition: none; }
++	.card { transition: none; }
++}
+diff --git a/assets/css/space.css b/assets/css/space.css
+new file mode 100644
+index 0000000..43e0d5e
+--- /dev/null
++++ b/assets/css/space.css
+@@ -0,0 +1,114 @@
++/* Spatial portfolio: fly through 3D space. Works as a plain stacked page without JS. */
++:root {
++	--bg: #07080d; --bg2: #1a1030; --glow: #ff6b3d;
++	--panel: rgba(18, 20, 30, .72); --line: rgba(255, 255, 255, .14);
++	--text: #eceef4; --muted: #a0a7b6; --accent: #ff6b3d; --accent-2: #ffb86b;
++	--mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
++	--sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
++	--head: "Space Grotesk", "Inter", system-ui, sans-serif;
++	color-scheme: dark;
++}
++:root[data-theme="light"] {
++	--bg: #f6f1ea; --bg2: #ffd9c4; --glow: #e24a17;
++	--panel: rgba(255, 255, 255, .78); --line: rgba(0, 0, 0, .14);
++	--text: #1b1c20; --muted: #5a5f6b; --accent: #e24a17; --accent-2: #b8570c;
++	color-scheme: light;
++}
++* { box-sizing: border-box; }
++html { background: var(--bg); }
++body { margin: 0; font: 400 1rem/1.65 var(--sans); color: var(--text); background: var(--bg); -webkit-font-smoothing: antialiased; }
++a { color: var(--accent); }
++:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
++h1, h2, h3 { font-family: var(--head); letter-spacing: -.02em; line-height: 1.12; margin: 0 0 .5em; }
++h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); }
++h3 { font-size: 1.05rem; }
++p { margin: 0 0 .9em; }
++.eyebrow { font: 600 .72rem var(--mono); letter-spacing: .2em; text-transform: uppercase; color: var(--accent); margin-bottom: .7rem; }
++.muted { color: var(--muted); }
++
++/* HUD */
++#hud-top {
++	position: fixed; top: 0; left: 0; right: 0; z-index: 50; display: flex; justify-content: space-between; align-items: center;
++	padding: 14px clamp(14px, 3vw, 32px); font: 500 .82rem var(--mono); pointer-events: none;
++}
++#hud-top > * { pointer-events: auto; }
++.brand { font: 700 1.05rem var(--head); letter-spacing: .14em; color: var(--text); text-decoration: none; }
++.brand b { color: var(--accent); }
++.hud-links { display: flex; gap: 14px; align-items: center; color: var(--muted); }
++.hud-links a { color: var(--muted); text-decoration: none; }
++.hud-links a:hover { color: var(--text); }
++.hud-links button { background: none; border: 1px solid var(--line); color: var(--text); border-radius: 50%; width: 32px; height: 32px; cursor: pointer; }
++#rail { position: fixed; right: clamp(10px, 2vw, 26px); top: 50%; transform: translateY(-50%); z-index: 50; display: none; flex-direction: column; gap: 14px; }
++.spatial #rail { display: flex; }
++#rail button {
++	position: relative; width: 12px; height: 12px; border-radius: 50%; border: 1px solid var(--muted); background: transparent; cursor: pointer; padding: 0;
++}
++#rail button.on { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 12px var(--accent); }
++#rail button::before {
++	content: attr(data-label); position: absolute; right: 22px; top: 50%; transform: translateY(-50%); white-space: nowrap;
++	font: .7rem var(--mono); color: var(--text); opacity: 0; transition: opacity .15s; pointer-events: none;
++	background: var(--panel); padding: 2px 8px; border-radius: 6px; border: 1px solid var(--line);
++}
++#rail button:hover::before, #rail button:focus-visible::before { opacity: 1; }
++#hint {
++	position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); z-index: 50; display: none;
++	font: .74rem var(--mono); color: var(--muted); letter-spacing: .12em; text-transform: uppercase; transition: opacity .4s;
++}
++.spatial #hint { display: block; }
++#depth { position: fixed; left: clamp(14px, 3vw, 32px); bottom: 22px; z-index: 50; font: .74rem var(--mono); color: var(--muted); display: none; }
++.spatial #depth { display: block; }
++
++/* Fallback: plain stacked layout (no JS) */
++#world { max-width: 760px; margin: 0 auto; padding: 90px 20px 60px; }
++.panel { margin-bottom: 28px; padding: 24px; border: 1px solid var(--line); border-radius: 18px; background: var(--panel); }
++.panel.hero { background: none; border: 0; padding: 40px 0; }
++.hero h1 { font-size: clamp(2.6rem, 9vw, 4.6rem); margin: .1em 0 .3em; }
++.hero h1 span { color: var(--accent); }
++.hero .lead { font-size: 1.15rem; color: var(--muted); max-width: 42ch; }
++.btns { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
++.btn { display: inline-block; padding: .55rem 1.1rem; border-radius: 999px; border: 1px solid var(--line); text-decoration: none; color: var(--text); font-weight: 600; font-size: .88rem; background: none; cursor: pointer; font-family: inherit; }
++.btn:hover { border-color: var(--accent); }
++.btn.primary { background: var(--accent); border-color: var(--accent); color: #111; }
++.cards { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
++.card { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
++.card h3 { margin: 0 0 .3em; }
++.card p { font-size: .86rem; color: var(--muted); margin: 0 0 .3em; }
++.card a { font-size: .85rem; }
++.tags { display: flex; flex-wrap: wrap; gap: .3rem; margin: .3rem 0; }
++.tag { font: .66rem var(--mono); padding: .1rem .5rem; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
++.portrait { width: 110px; height: 110px; border-radius: 16px; object-fit: cover; float: right; margin: 0 0 8px 14px; border: 1px solid var(--line); }
++.chips { display: flex; flex-wrap: wrap; gap: 9px; padding: 0; margin: 0; list-style: none; }
++.chip { display: flex; align-items: center; gap: 8px; padding: 5px 13px 5px 7px; border: 1px solid var(--line); border-radius: 999px; font-weight: 500; font-size: .92rem; }
++.chip img { width: 24px; height: 24px; border-radius: 6px; object-fit: contain; }
++form { display: grid; gap: 10px; }
++label { display: grid; gap: 3px; font-size: .74rem; color: var(--muted); font-weight: 600; }
++input, textarea { font: inherit; color: var(--text); background: transparent; border: 1px solid var(--line); border-radius: 10px; padding: .55rem .8rem; width: 100%; }
++textarea { min-height: 84px; resize: vertical; }
++
++/* Spatial mode */
++.spatial, .spatial body { height: 100%; }
++.spatial body { overflow-x: hidden; }
++.spatial #space {
++	position: fixed; inset: 0; overflow: hidden; perspective: 900px; perspective-origin: 50% 46%;
++	background:
++		radial-gradient(900px 600px at 75% 15%, color-mix(in srgb, var(--glow) 24%, transparent), transparent 60%),
++		radial-gradient(900px 700px at 10% 95%, color-mix(in srgb, var(--bg2) 95%, transparent), transparent 60%), var(--bg);
++}
++.spatial #world {
++	position: absolute; inset: 0; max-width: none; margin: 0; padding: 0; transform-style: preserve-3d; will-change: transform;
++}
++.spatial .panel {
++	position: absolute; left: 50%; top: 50%; width: min(560px, 88vw); max-height: 78vh; overflow: auto; margin: 0;
++	transform-style: preserve-3d; backface-visibility: hidden; backdrop-filter: blur(10px);
++	box-shadow: 0 30px 90px rgba(0, 0, 0, .45); opacity: 0; will-change: transform, opacity; overscroll-behavior: contain;
++}
++.spatial .panel.hero { width: min(760px, 92vw); box-shadow: none; backdrop-filter: none; overflow: visible; text-align: left; }
++.spatial .panel.near { pointer-events: auto; } .spatial .panel:not(.near) { pointer-events: none; }
++.spatial .star { position: absolute; left: 50%; top: 50%; width: 3px; height: 3px; border-radius: 50%; background: var(--text); opacity: .55; }
++.spatial .cube { position: absolute; left: 50%; top: 50%; transform-style: preserve-3d; animation: spin 26s linear infinite; }
++.spatial .cube i { position: absolute; border: 1px solid color-mix(in srgb, var(--accent) 65%, transparent); background: color-mix(in srgb, var(--accent) 6%, transparent); }
++@keyframes spin { to { rotate: 1 1 0 360deg; } }
++.spatial .scroller { height: calc(100vh + var(--travel, 6000px)); }
++.cube, .star { display: none; } .spatial .cube, .spatial .star { display: block; }
++@media (max-width: 700px) { .hud-links a { display: none; } .spatial .panel { width: 80vw; padding: 18px; max-height: 74vh; } .spatial .panel.hero { width: 88vw; } .spatial #hint { bottom: 14px; } .spatial #depth { display: none; } }
++@media (prefers-reduced-motion: reduce) { .spatial .cube { animation: none; } }
+diff --git a/assets/js/os.js b/assets/js/os.js
+new file mode 100644
+index 0000000..85f8f48
+--- /dev/null
++++ b/assets/js/os.js
+@@ -0,0 +1,202 @@
++(function () {
++	'use strict';
++	var root = document.documentElement;
++	var $ = function (s, c) { return (c || document).querySelector(s); };
++	var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
++	var store = {
++		get: function (k, s) { try { return (s ? sessionStorage : localStorage).getItem(k); } catch (e) { return null; } },
++		set: function (k, v, s) { try { (s ? sessionStorage : localStorage).setItem(k, v); } catch (e) {} }
++	};
++
++	/* ---------- Theme ---------- */
++	var themeBtn = $('#theme');
++	function setTheme(t) {
++		root.setAttribute('data-theme', t); store.set('theme', t);
++		if (themeBtn) themeBtn.textContent = t === 'light' ? '☾' : '☀';
++	}
++	var light = window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches;
++	setTheme(store.get('theme') || (light ? 'light' : 'dark'));
++	themeBtn.addEventListener('click', function () { setTheme(root.getAttribute('data-theme') === 'light' ? 'dark' : 'light'); });
++
++	/* ---------- Clock ---------- */
++	var clock = $('#clock');
++	function tick() { clock.textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }); }
++	tick(); setInterval(tick, 20000);
++
++	/* ---------- Windows ---------- */
++	var wins = $$('.win'), dock = $('#dock'), icons = $('#icons'), zTop = 10, count = 0;
++	var byApp = {};
++	wins.forEach(function (w) {
++		var app = w.dataset.app; byApp[app] = w;
++		// titlebar
++		var bar = document.createElement('div'); bar.className = 'titlebar';
++		bar.innerHTML = '<div class="lights"><button class="c" type="button" aria-label="Close"></button>' +
++			'<button class="m" type="button" aria-label="Minimize"></button><button class="x" type="button" aria-label="Maximize"></button></div>' +
++			'<span class="title"></span><span style="width:46px"></span>';
++		$('.title', bar).textContent = w.dataset.title;
++		w.insertBefore(bar, w.firstChild);
++		w.setAttribute('role', 'dialog');
++		bar.querySelector('.c').addEventListener('click', function () { closeWin(app); });
++		bar.querySelector('.m').addEventListener('click', function () { closeWin(app); });
++		bar.querySelector('.x').addEventListener('click', function () { w.classList.toggle('max'); });
++		bar.addEventListener('dblclick', function () { w.classList.toggle('max'); });
++		w.addEventListener('pointerdown', function () { focusWin(w); });
++		drag(w, bar);
++
++		// dock + desktop icon
++		var d = document.createElement('button');
++		d.type = 'button'; d.dataset.app = app; d.dataset.tip = w.dataset.label; d.setAttribute('aria-label', 'Open ' + w.dataset.label);
++		d.textContent = w.dataset.icon; d.addEventListener('click', function () { toggleWin(app); });
++		dock.appendChild(d);
++		if (app !== 'terminal') {
++			var i = document.createElement('button');
++			i.type = 'button'; i.className = 'icon-btn';
++			i.innerHTML = '<span class="glyph" aria-hidden="true"></span><span></span>';
++			i.firstChild.textContent = w.dataset.icon; i.lastChild.textContent = w.dataset.label;
++			i.addEventListener('dblclick', function () { openWin(app); });
++			i.addEventListener('click', function (e) { if (e.detail === 0) openWin(app); });
++			icons.appendChild(i);
++		}
++	});
++
++	function focusWin(w) {
++		wins.forEach(function (x) { x.classList.remove('top'); });
++		w.style.zIndex = ++zTop; w.classList.add('top');
++	}
++	function openWin(app) {
++		var w = byApp[app]; if (!w) return false;
++		if (!w.classList.contains('show')) {
++			if (!w.dataset.placed) {
++				var n = count++ % 6, small = innerWidth < 760;
++				w.style.left = small ? '8px' : Math.min(innerWidth - 640, 150 + n * 34) + 'px';
++				w.style.top = small ? '8px' : (40 + n * 30) + 'px';
++				w.dataset.placed = '1';
++			}
++			w.classList.add('show');
++		}
++		focusWin(w); syncDock();
++		if (app === 'terminal') setTimeout(function () { termInput && termInput.focus(); }, 30);
++		return true;
++	}
++	function closeWin(app) { byApp[app].classList.remove('show', 'max'); syncDock(); }
++	function toggleWin(app) {
++		var w = byApp[app];
++		if (w.classList.contains('show') && w.classList.contains('top')) closeWin(app); else openWin(app);
++	}
++	function syncDock() {
++		$$('#dock button').forEach(function (b) { b.classList.toggle('open', byApp[b.dataset.app].classList.contains('show')); });
++	}
++	function drag(w, bar) {
++		var sx, sy, ox, oy, on = false;
++		bar.addEventListener('pointerdown', function (e) {
++			if (e.target.closest('button') || w.classList.contains('max') || innerWidth < 760) return;
++			on = true; sx = e.clientX; sy = e.clientY; ox = w.offsetLeft; oy = w.offsetTop;
++			bar.setPointerCapture(e.pointerId);
++		});
++		bar.addEventListener('pointermove', function (e) {
++			if (!on) return;
++			w.style.left = Math.max(-w.offsetWidth + 80, Math.min(innerWidth - 80, ox + e.clientX - sx)) + 'px';
++			w.style.top = Math.max(0, Math.min(innerHeight - 110, oy + e.clientY - sy)) + 'px';
++		});
++		function end() { on = false; }
++		bar.addEventListener('pointerup', end); bar.addEventListener('pointercancel', end);
++	}
++	document.addEventListener('keydown', function (e) {
++		if (e.key === 'Escape') {
++			var top = $$('.win.show').sort(function (a, b) { return b.style.zIndex - a.style.zIndex; })[0];
++			if (top) closeWin(top.dataset.app);
++		}
++		if (e.key === '`' && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); toggleWin('terminal'); }
++	});
++
++	/* ---------- Contact form (opens mail app) ---------- */
++	$('#contact-form').addEventListener('submit', function (e) {
++		e.preventDefault();
++		var d = new FormData(e.target);
++		location.href = 'mailto:dilanpoulouseuke@gmail.com?subject=' + encodeURIComponent('Portfolio message from ' + d.get('name')) +
++			'&body=' + encodeURIComponent(d.get('message') + '\n\n- ' + d.get('name') + ' (' + d.get('email') + ')');
++	});
++
++	/* ---------- Terminal ---------- */
++	var term = $('#term'), termInput, hist = [], hi = 0;
++	var files = { about: 'about', field: 'field', skills: 'skills', projects: 'projects', writing: 'writing', contact: 'contact' };
++	function out(text, cls) { var d = document.createElement('div'); d.className = 'out ' + (cls || ''); d.textContent = text; term.insertBefore(d, $('.line', term)); return d; }
++	function outLink(label, href) { var d = document.createElement('div'); d.className = 'out'; var a = document.createElement('a'); a.href = href; a.textContent = label; d.appendChild(a); term.insertBefore(d, $('.line', term)); }
++	function prompt() {
++		var l = document.createElement('div'); l.className = 'line';
++		l.innerHTML = '<span class="p">dilan@portfolio</span><span>:~$</span>';
++		termInput = document.createElement('input'); termInput.type = 'text'; termInput.autocomplete = 'off'; termInput.spellcheck = false;
++		termInput.setAttribute('aria-label', 'Terminal command');
++		l.appendChild(termInput); term.appendChild(l);
++		termInput.addEventListener('keydown', onKey);
++	}
++	var cmds = {
++		help: function () { out('commands: help  ls  whoami  neofetch  skills  projects  contact  open <app>  theme  resume  blog  clear'); },
++		ls: function () { out(Object.keys(files).join('   ') + '   resume.pdf'); },
++		whoami: function () { out('Dilan P - learner, maker, tasteful average guy.'); },
++		neofetch: function () {
++			out('       ___        dilan@portfolio\n  ____/   \\___    ---------------\n /  _   ___    \\   OS: DilanOS 2026\n|  | | |   |   |   Kernel: curiosity 6.x\n|  |_| |___|   |   Shell: html5-sh\n \\_____________/    Uptime: since 2017\n                    Fields: AI, Web, Cloud, OS, Data', 'a');
++		},
++		skills: function () { out('Next.js · TypeScript · Figma · Sass · Netlify · Astro · C#'); },
++		projects: function () { out('1. Real-time censoring\n2. Emotion tweet detector\n3. Personal VPN (AWS + OpenVPN)\n4. Project Kaizen (open-source smartwatch OS)\n5. This desktop'); openWin('projects'); },
++		contact: function () { out('dilanpoulouseuke@gmail.com'); openWin('contact'); },
++		theme: function () { setTheme(root.getAttribute('data-theme') === 'light' ? 'dark' : 'light'); out('theme switched'); },
++		resume: function () { outLink('Open DILAN P RESUME.pdf', 'DILAN P RESUME.pdf'); },
++		blog: function () { outLink('hunterblog.netlify.app', 'https://hunterblog.netlify.app/'); },
++		clear: function () { $$('.out', term).forEach(function (n) { n.remove(); }); },
++		open: function (a) {
++			var app = (a[0] || '').replace(/\/$/, '').replace(/\.(md|sh)$/, '');
++			if (app && app !== 'terminal' && openWin(app)) out('opening ' + app + '...'); else out('open: unknown app. try ls');
++		},
++		sudo: function () { out('nice try. this portfolio runs with least privilege.'); }
++	};
++	function onKey(e) {
++		if (e.key === 'Enter') {
++			var v = termInput.value.trim(); termInput.value = '';
++			out('dilan@portfolio:~$ ' + v, 'p');
++			if (v) {
++				hist.push(v); hi = hist.length;
++				var p = v.split(/\s+/), c = p.shift().toLowerCase();
++				if (cmds[c]) cmds[c](p); else if (files[c]) openWin(c); else out(c + ': command not found. type help');
++			}
++			term.scrollTop = term.scrollHeight;
++		} else if (e.key === 'ArrowUp') { if (hi > 0) termInput.value = hist[--hi]; e.preventDefault(); }
++		else if (e.key === 'ArrowDown') { termInput.value = hi < hist.length - 1 ? hist[++hi] : (hi = hist.length, ''); e.preventDefault(); }
++		else if (e.key === 'Tab') { e.preventDefault(); var m = Object.keys(cmds).concat(Object.keys(files)).filter(function (k) { return k.indexOf(termInput.value) === 0; }); if (m.length === 1) termInput.value = m[0]; }
++	}
++	term.addEventListener('click', function () { termInput && termInput.focus(); });
++	prompt();
++	out('DilanOS terminal. type "help" to begin.', 'a');
++
++	/* ---------- Boot sequence ---------- */
++	var boot = $('#boot');
++	var seen = store.get('booted', true);
++	var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
++	function finish() {
++		if (boot.classList.contains('done')) return;
++		boot.classList.add('done'); store.set('booted', '1', true);
++		setTimeout(function () { boot.remove(); }, 600);
++		var q = new URLSearchParams(location.search).get('open');
++		if (q && byApp[q]) openWin(q); else openWin('about');
++	}
++	if (seen || reduce) { boot.remove(); var q0 = new URLSearchParams(location.search).get('open'); store.set('booted', '1', true); openWin(q0 && byApp[q0] ? q0 : 'about'); }
++	else {
++		var lines = [
++			'DilanOS bootloader v2026.1',
++			'[  ok  ] mounting /home/dilan',
++			'[  ok  ] loading modules: ai web cloud os data',
++			'[  ok  ] starting window manager',
++			'[  ok  ] starting dock',
++			'welcome.'
++		], i = 0;
++		boot.setAttribute('aria-hidden', 'true');
++		(function next() {
++			if (i >= lines.length) return setTimeout(finish, 350);
++			var d = document.createElement('div');
++			d.innerHTML = lines[i].replace('[  ok  ]', '<span class="ok">[  ok  ]</span>');
++			boot.appendChild(d); i++; setTimeout(next, 230);
++		})();
++		var h = document.createElement('div'); h.className = 'hint'; h.textContent = 'press any key to skip'; boot.appendChild(h);
++		['keydown', 'pointerdown'].forEach(function (ev) { boot.addEventListener(ev, finish); document.addEventListener(ev, finish, { once: true }); });
++	}
++})();
+diff --git a/assets/js/site.js b/assets/js/site.js
+new file mode 100644
+index 0000000..3841d9a
+--- /dev/null
++++ b/assets/js/site.js
+@@ -0,0 +1,51 @@
++(function () {
++	var root = document.documentElement;
++
++	// Theme: saved choice, else system preference
++	var saved = null;
++	try { saved = localStorage.getItem('theme'); } catch (e) {}
++	var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
++	root.setAttribute('data-theme', saved || (prefersLight ? 'light' : 'dark'));
++
++	document.addEventListener('DOMContentLoaded', function () {
++		var btn = document.querySelector('.theme-toggle');
++		function sync() {
++			var light = root.getAttribute('data-theme') === 'light';
++			if (btn) {
++				btn.textContent = light ? '☾' : '☀';
++				btn.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme');
++			}
++		}
++		sync();
++		if (btn) btn.addEventListener('click', function () {
++			var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
++			root.setAttribute('data-theme', next);
++			try { localStorage.setItem('theme', next); } catch (e) {}
++			sync();
++		});
++
++		// Reveal on scroll
++		var items = document.querySelectorAll('.reveal');
++		if ('IntersectionObserver' in window) {
++			var io = new IntersectionObserver(function (entries) {
++				entries.forEach(function (en) {
++					if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
++				});
++			}, { threshold: 0.12 });
++			items.forEach(function (el) { io.observe(el); });
++		} else {
++			items.forEach(function (el) { el.classList.add('in'); });
++		}
++
++		// Contact form: opens the visitor's mail app (no backend needed)
++		var form = document.getElementById('contact-form');
++		if (form) form.addEventListener('submit', function (e) {
++			e.preventDefault();
++			var d = new FormData(form);
++			var body = d.get('message') + '\n\n- ' + d.get('name') + ' (' + d.get('email') + ')';
++			window.location.href = 'mailto:dilanpoulouseuke@gmail.com?subject=' +
++				encodeURIComponent('Portfolio message from ' + d.get('name')) +
++				'&body=' + encodeURIComponent(body);
++		});
++	});
++})();
+diff --git a/assets/js/space.js b/assets/js/space.js
+new file mode 100644
+index 0000000..53d4f6b
+--- /dev/null
++++ b/assets/js/space.js
+@@ -0,0 +1,134 @@
++(function () {
++	'use strict';
++	var root = document.documentElement;
++	var $ = function (s, c) { return (c || document).querySelector(s); };
++	var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
++	var store = function (k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } };
++
++	/* Theme */
++	var tbtn = $('#theme');
++	function setTheme(t) { root.setAttribute('data-theme', t); store('theme', t); tbtn.textContent = t === 'light' ? '☾' : '☀'; }
++	setTheme(store('theme') || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
++	tbtn.addEventListener('click', function () { setTheme(root.getAttribute('data-theme') === 'light' ? 'dark' : 'light'); });
++
++	/* Contact form */
++	$('#contact-form').addEventListener('submit', function (e) {
++		e.preventDefault();
++		var d = new FormData(e.target);
++		location.href = 'mailto:dilanpoulouseuke@gmail.com?subject=' + encodeURIComponent('Portfolio message from ' + d.get('name')) +
++			'&body=' + encodeURIComponent(d.get('message') + '\n\n- ' + d.get('name') + ' (' + d.get('email') + ')');
++	});
++
++	/* Spatial mode */
++	var world = $('#world'), panels = $$('.panel', world), N = panels.length;
++	var GAP = 1100, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
++	root.classList.add('spatial');
++
++	var W = innerWidth, H = innerHeight, narrow = W < 700;
++	var xs = [0, -.2, .2, -.18, .18, -.2, 0], ys = [0, -10, 20, -20, 10, 0, 0];
++	function layout() {
++		W = innerWidth; H = innerHeight; narrow = W < 700;
++		panels.forEach(function (p, i) {
++			var x = narrow ? 0 : (xs[i] || 0) * W, y = narrow ? 0 : (ys[i] || 0);
++			p.style.transform = 'translate3d(' + x + 'px,' + y + 'px,' + (-i * GAP) + 'px) translate(-50%,-50%)';
++		});
++		var travel = (N - 1) * GAP * 0.9; // scroll distance (px) mapped to camera distance
++		document.documentElement.style.setProperty('--travel', travel + 'px');
++	}
++
++	/* Deterministic random so the starfield is stable */
++	var seed = 7; function rnd() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
++	var span = N * GAP + 1200;
++	for (var s = 0; s < 150; s++) {
++		var st = document.createElement('i'); st.className = 'star';
++		var sx = (rnd() - .5) * 3000, sy = (rnd() - .5) * 2000, sz = -rnd() * span + 400;
++		st.style.transform = 'translate3d(' + sx + 'px,' + sy + 'px,' + sz + 'px)';
++		var sz2 = 1 + rnd() * 2.5; st.style.width = st.style.height = sz2 + 'px'; st.style.opacity = (.25 + rnd() * .5).toFixed(2);
++		world.appendChild(st);
++	}
++	function makeCube(size, x, y, z, dur) {
++		var c = document.createElement('div'); c.className = 'cube';
++		c.style.width = c.style.height = size + 'px';
++		c.style.transform = 'translate3d(' + x + 'px,' + y + 'px,' + z + 'px)';
++		c.style.animationDuration = dur + 's';
++		[['rotateY(0deg)'], ['rotateY(90deg)'], ['rotateY(180deg)'], ['rotateY(270deg)'], ['rotateX(90deg)'], ['rotateX(-90deg)']].forEach(function (f) {
++			var i = document.createElement('i'); i.style.width = i.style.height = size + 'px';
++			i.style.left = '-' + size / 2 + 'px'; i.style.top = '-' + size / 2 + 'px';
++			i.style.transform = f[0] + ' translateZ(' + size / 2 + 'px)'; c.appendChild(i);
++		});
++		world.appendChild(c);
++	}
++	makeCube(140, -620, -180, -GAP * 0.6, 28);
++	makeCube(100, 640, 200, -GAP * 1.5, 22);
++	makeCube(170, -700, 120, -GAP * 2.7, 34);
++	makeCube(120, 660, -160, -GAP * 3.8, 26);
++	makeCube(150, -640, -120, -GAP * 5.0, 30);
++	makeCube(110, 620, 150, -GAP * 5.8, 24);
++
++	/* Rail */
++	var rail = $('#rail');
++	panels.forEach(function (p, i) {
++		var b = document.createElement('button'); b.type = 'button'; b.dataset.label = p.dataset.name; b.setAttribute('aria-label', 'Go to ' + p.dataset.name);
++		b.addEventListener('click', function () { goTo(i); }); rail.appendChild(b);
++	});
++	var dots = $$('button', rail);
++
++	/* Camera */
++	var cur = 0, target = 0, px = 0, py = 0, tpx = 0, tpy = 0, active = -1;
++	function maxScroll() { return Math.max(1, document.documentElement.scrollHeight - H); }
++	function scrollToCam() { return Math.min(1, Math.max(0, scrollY / maxScroll())) * (N - 1) * GAP; }
++	function goTo(i, instant) {
++		i = Math.max(0, Math.min(N - 1, i));
++		scrollTo({ top: i / (N - 1) * maxScroll(), behavior: instant || reduce ? 'auto' : 'smooth' });
++	}
++	var hint = $('#hint'), depth = $('#depth');
++	function frame() {
++		target = scrollToCam();
++		cur += (target - cur) * (reduce ? 1 : 0.09);
++		px += (tpx - px) * 0.06; py += (tpy - py) * 0.06;
++		world.style.transform = 'rotateX(' + py.toFixed(2) + 'deg) rotateY(' + px.toFixed(2) + 'deg) translateZ(' + cur.toFixed(1) + 'px)';
++		var a = Math.round(cur / GAP);
++		panels.forEach(function (p, i) {
++			var rel = i * GAP - cur, o;
++			if (rel < 0) o = 1 + rel / 420; else o = Math.pow(Math.max(0, 1 - rel / (GAP * 0.95)), 1.4);
++			o = Math.max(0, Math.min(1, o));
++			p.style.opacity = o.toFixed(3);
++			p.style.visibility = o < 0.01 ? 'hidden' : 'visible';
++			p.classList.toggle('near', Math.abs(rel) < GAP * 0.4);
++		});
++		if (a !== active) {
++			active = a; dots.forEach(function (d, i) { d.classList.toggle('on', i === a); });
++		}
++		depth.textContent = 'DEPTH ' + String(Math.round(cur / 10)).padStart(4, '0') + ' · ' + panels[Math.max(0, Math.min(N - 1, a))].dataset.name.toUpperCase();
++		if (scrollY > 40) hint.style.opacity = 0;
++		requestAnimationFrame(frame);
++	}
++
++	/* Input */
++	addEventListener('pointermove', function (e) {
++		if (e.pointerType === 'touch' || reduce) return;
++		tpx = (e.clientX / W - .5) * 7; tpy = -(e.clientY / H - .5) * 5;
++	});
++	document.addEventListener('keydown', function (e) {
++		if (/INPUT|TEXTAREA/.test(document.activeElement.tagName)) return;
++		var cur_i = Math.round(cur / GAP);
++		if (['ArrowDown', 'PageDown', ' ', 'ArrowRight'].indexOf(e.key) > -1) { e.preventDefault(); goTo(cur_i + 1); }
++		else if (['ArrowUp', 'PageUp', 'ArrowLeft'].indexOf(e.key) > -1) { e.preventDefault(); goTo(cur_i - 1); }
++		else if (e.key === 'Home') { e.preventDefault(); goTo(0); }
++		else if (e.key === 'End') { e.preventDefault(); goTo(N - 1); }
++	});
++	panels.forEach(function (p, i) { p.addEventListener('focusin', function () { if (Math.round(cur / GAP) !== i) goTo(i); }); });
++	$$('[data-go]').forEach(function (a) {
++		a.addEventListener('click', function (e) {
++			e.preventDefault();
++			var i = panels.findIndex(function (p) { return p.id === a.dataset.go; }); if (i > -1) goTo(i);
++		});
++	});
++	addEventListener('resize', function () { layout(); });
++
++	layout();
++	var q = new URLSearchParams(location.search).get('open');
++	var qi = q ? panels.findIndex(function (p) { return p.id === q; }) : -1;
++	if (qi > -1) { goTo(qi, true); cur = qi * GAP; }
++	requestAnimationFrame(frame);
++})();
+diff --git a/index.html b/index.html
+index a0f4ce9..0247e75 100644
+--- a/index.html
++++ b/index.html
+@@ -1,185 +1,126 @@
+-<!DOCTYPE HTML>
+-<html>
+-	<head>
+-		<title>DILAN</title>
+-		<meta charset="utf-8" />
+-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+-		<link rel="stylesheet" href="assets/css/main.css" />
+-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+-		<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+-		<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+-		<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+-		<link rel="manifest" href="site.webmanifest">
+-	</head>
+-	<body class="is-preload">
++<!DOCTYPE html>
++<html lang="en" data-theme="dark">
++<head>
++	<meta charset="utf-8" />
++	<meta name="viewport" content="width=device-width, initial-scale=1" />
++	<title>Dilan P | Portfolio</title>
++	<meta name="description" content="Dilan P - a 3D, fly-through portfolio covering AI, web development, cloud computing, operating systems and data engineering projects." />
++	<meta name="theme-color" content="#07080d" />
++	<meta property="og:title" content="Dilan P | Portfolio" />
++	<meta property="og:description" content="Scroll to fly through my work in 3D space." />
++	<meta property="og:type" content="website" />
++	<link rel="preconnect" href="https://fonts.googleapis.com" />
++	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
++	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" />
++	<link rel="stylesheet" href="assets/css/space.css" />
++	<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
++	<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
++	<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
++	<link rel="manifest" href="site.webmanifest" />
++	<script src="assets/js/space.js" defer></script>
++</head>
++<body>
++	<div id="hud-top">
++		<a class="brand" href="index.html">DILAN<b>.</b></a>
++		<div class="hud-links">
++			<a href="os.html">desktop mode</a>
++			<a href="About.html">classic pages</a>
++			<button id="theme" type="button" aria-label="Switch theme">☾</button>
++		</div>
++	</div>
++	<nav id="rail" aria-label="Sections"></nav>
++	<div id="hint">scroll to fly · arrow keys work too</div>
++	<div id="depth" aria-hidden="true"></div>
+ 
+-		<!-- Wrapper -->
+-			<div id="wrapper">
++	<div id="space">
++		<main id="world">
+ 
+-				<!-- Header -->
+-					<header id="header" class="alt">
+-						<div class="logo"><span class="glitch"  data-glitch="DILAN">DILAN</span></div>
+-						<p>Average guy with a knack for all things tasteful</p>
+-					</header>
+-				<!-- Nav -->
+-				<header id="Header" >
+-					<nav id="nav">
+-						<ul>
+-							<li><a href="#intro" class="active">HOME</a></li>
+-							<li><a href="#first" class="active">FIELD</a></li>
+-							<li><a href="#second" class="active">SKILSS</a></li>
+-						    <li><a href="#third" class="active">PROJECTS</a></li>						
+-						</ul>
+-						</nav>
+-				</header>
+-				<br>
+-				<!-- Main -->
+-				<div id="main">
++			<section class="panel hero" data-name="Start">
++				<p class="eyebrow">Portfolio · 2026</p>
++				<h1>Learn stuff.<br /><span>Make stuff.</span></h1>
++				<p class="lead">Average guy with a knack for all things tasteful. Scroll to travel through my work.</p>
++				<div class="btns">
++					<a class="btn primary" href="#projects" data-go="projects">Fly to projects</a>
++					<a class="btn" href="DILAN P RESUME.pdf">Curriculum Vitae</a>
++				</div>
++			</section>
+ 
+-					<!-- Introduction -->
+-						<section id="intro" class="main inactive">
+-							<div class="spotlight">
+-								<div class="content">
+-									<header class="major">
+-										<h2>About Me</h2>
+-									</header>
+-									<p>I've spent years honing my craft in working across various domains and tackling a multitude of challenges through trial and error method.</p>
+-									<ul class="actions">
+-										<li><a href="About.html" class="button">Learn More</a></li>
+-										<li><a href="DILAN P RESUME.pdf" class="button">Curriculum Vitae</a></li>
+-									</ul>
+-								</div>
+-								<span class="image"><img src="images/403725047_1269252150407271_45899597499198618_n.jpg" alt=""></span>
+-							</div>
+-						</section>
+-				
+-					<!-- First Section -->
+-						<section id="first" class="main special inactive">
+-							<header class="major">
+-								<h2>Field of Knowledge</h2>
+-							</header>
+-							<ul class="features">
+-								<li>
+-									<span class="icon solid major style1 fa-brain"></span>
+-									<h3>Artificial Intelligence</h3>
+-									<p>AI enthusiast in developing cutting-edge AI solutions, from natural language processing to computer vision. </p>
+-								</li>
+-								<li>
+-									<span class="icon solid major style3 fa-code"></span>
+-									<h3>Web Devlopment</h3>
+-									<p>I thrive on bringing creative ideas to life in the digital realm. From responsive designs to seamless user experiences.</p>
+-								</li><li>
+-									<i class="icon solid major style4 fa fa-cloud"></i>										
+-									<h3>Cloud Computing</h3>
+-									<p>Skilled in designing scalable and resilient cloud architectures using leading platforms like AWS, Azure, and Google Cloud.</p>
+-								</li>
+-								<li>
+-									<i class="icon solid major style12 fa fa-microchip"></i>										
+-									<h3>Operating System</h3>
+-									<p>Diving deep into operating systems, learning the ins and outs of how they work and how to build them. I've tackled everything from kernel development to file system design.</p>
+-								</li>
+-								<li>
+-									<i class="icon solid major style6 fa fa-database"></i>										
+-									<h3>Data engineering</h3>
+-									<p>Diving deep into operating systems, learning the ins and outs of how they work and how to build them. I've tackled everything from kernel development to file system design.</p>
+-								</li>
+-							</ul>
+-							<footer class="major">
+-								<ul class="actions special">
+-									<li><a href="Field.html" class="button">Learn More</a></li>
+-								</ul>
+-							</footer>
+-						</section>
+-				
+-				
+-		
+-						<section id="second" class="main special">
+-							<header class="major">
+-								<h2>Skills</h2>
+-								<section class="tech-stack section gradient-top astro-3JVNOSA3">
+-									<div class="container astro-3JVNOSA3">
+-									  <div class="subtitle astro-3JVNOSA3">
+-										I'm most familiar with this stack:
+-									  </div>
+-									  
+-									  <div class="tech-stack-icons astro-LDGDDRD7">
+-								
+-								   <div class="tech-stack-icon astro-IKZ5TM2W tech-stack-icon--dark" data-aos="fade-up" data-aos-delay="550" style="--color: #2E302C;">
+-									  <img fit="contain" background="#2E302C" alt="" class="astro-IKZ5TM2W" width="48" height="48" src="images\Tech\nextjs_Z1ag78q.webp" loading="lazy" decoding="async">
+-									  <div class="tech-stack-icon__text astro-IKZ5TM2W" style="--color: #2E302C;">Next.js</div>
+-								  </div><div class="tech-stack-icon astro-IKZ5TM2W tech-stack-icon--small-text" data-aos="fade-up" data-aos-delay="600" style="--color: #2E302C;">
+-									  <img fit="contain" background="#2E302C" alt="" class="astro-IKZ5TM2W" width="48" height="48" src="images\Tech\typescript_Qxf5L.webp" loading="lazy" decoding="async">
+-									  <div class="tech-stack-icon__text astro-IKZ5TM2W" style="--color: #2E302C;">TypeScript</div>
+-								  </div>
+-								  <div class="tech-stack-icon astro-IKZ5TM2W" data-aos="fade-up" data-aos-delay="750" style="--color: #161616;">
+-									  <img fit="contain" background="#161616" alt="" class="astro-IKZ5TM2W" width="48" height="48" src="images\Tech\figma_Z1UQCmG.webp" loading="lazy" decoding="async">
+-									  <div class="tech-stack-icon__text astro-IKZ5TM2W" style="--color: #161616;">Figma</div>
+-								  </div><div class="tech-stack-icon astro-IKZ5TM2W" data-aos="fade-up" data-aos-delay="800" style="--color: #CD6799;">
+-									  <img fit="contain" background="#CD6799" alt="" class="astro-IKZ5TM2W" width="48" height="48" src="images\Tech\sass_o9QHM.webp" loading="lazy" decoding="async">
+-									  <div class="tech-stack-icon__text astro-IKZ5TM2W" style="--color: #CD6799;">Sass</div>
+-								  </div><div class="tech-stack-icon astro-IKZ5TM2W tech-stack-icon--dark" data-aos="fade-up" data-aos-delay="850" style="--color: #00C7B7;">
+-									  <img fit="contain" background="#00C7B7" alt="" class="astro-IKZ5TM2W" width="48" height="48" src="images\Tech\netlify_ztmJS.webp" loading="lazy" decoding="async">
+-									  <div class="tech-stack-icon__text astro-IKZ5TM2W" style="--color: #00C7B7;">Netlify</div>
+-								  </div><div class="tech-stack-icon astro-IKZ5TM2W tech-stack-icon--dark" data-aos="fade-up" data-aos-delay="900" style="--color: #FFD700;">
+-									  <img fit="contain" background="#FFD700" alt="" class="astro-IKZ5TM2W" width="48" height="48" src="images\Tech\astro_Z22p3JT.webp" loading="lazy" decoding="async">
+-									  <div class="tech-stack-icon__text astro-IKZ5TM2W" style="--color: #FFD700;">Astro</div>
+-								  </div><div class="tech-stack-icon astro-IKZ5TM2W" data-aos="fade-up" data-aos-delay="950" style="--color: #9B4F96;">
+-									  <img fit="contain" background="#9B4F96" alt="" class="astro-IKZ5TM2W" width="48" height="48" src="images\Tech\csharp_Z23P5lr.webp" loading="lazy" decoding="async">
+-									  <div class="tech-stack-icon__text astro-IKZ5TM2W" style="--color: #9B4F96;">C#</div>
+-								  </div>
+-									</section></header></section>
++			<section class="panel" id="about" data-name="About">
++				<p class="eyebrow">01 · About</p>
++				<img class="portrait" src="images/403725047_1269252150407271_45899597499198618_n.jpg" alt="Portrait of Dilan" width="110" height="110" />
++				<h2>Years of trial and error</h2>
++				<p>I've spent years honing my craft across various domains, tackling challenges through trial and error. When I've learned something in one field, I build something in it, then move on to the next.</p>
++				<p class="muted">Mantra from Master Roshi: work well, study well, play well, eat well, rest well.</p>
++				<div class="btns"><a class="btn" href="About.html">Read my story</a></div>
++			</section>
+ 
++			<section class="panel" id="field" data-name="Field">
++				<p class="eyebrow">02 · Field of knowledge</p>
++				<h2>Where I spend my time</h2>
++				<div class="cards">
++					<div class="card"><h3>🧠 Artificial Intelligence</h3><p>NLP and computer vision.</p></div>
++					<div class="card"><h3>💻 Web Development</h3><p>Self-taught, shipping since 2017.</p></div>
++					<div class="card"><h3>☁️ Cloud Computing</h3><p>AWS, Azure and Google Cloud.</p></div>
++					<div class="card"><h3>⚙️ Operating Systems</h3><p>Kernels and file systems.</p></div>
++					<div class="card"><h3>🗄️ Data Engineering</h3><p>Pipelines, ETL, warehousing.</p></div>
++				</div>
++				<div class="btns"><a class="btn" href="Field.html">More detail</a></div>
++			</section>
+ 
++			<section class="panel" id="skills" data-name="Skills">
++				<p class="eyebrow">03 · Skills</p>
++				<h2>Stack I'm most familiar with</h2>
++				<ul class="chips">
++					<li class="chip"><img src="images/Tech/nextjs_Z1ag78q.webp" alt="" width="24" height="24" loading="lazy" />Next.js</li>
++					<li class="chip"><img src="images/Tech/typescript_Qxf5L.webp" alt="" width="24" height="24" loading="lazy" />TypeScript</li>
++					<li class="chip"><img src="images/Tech/figma_Z1UQCmG.webp" alt="" width="24" height="24" loading="lazy" />Figma</li>
++					<li class="chip"><img src="images/Tech/sass_o9QHM.webp" alt="" width="24" height="24" loading="lazy" />Sass</li>
++					<li class="chip"><img src="images/Tech/netlify_ztmJS.webp" alt="" width="24" height="24" loading="lazy" />Netlify</li>
++					<li class="chip"><img src="images/Tech/astro_Z22p3JT.webp" alt="" width="24" height="24" loading="lazy" />Astro</li>
++					<li class="chip"><img src="images/Tech/csharp_Z23P5lr.webp" alt="" width="24" height="24" loading="lazy" />C#</li>
++				</ul>
++			</section>
+ 
+-								<section id="third" class="main special">
+-							<header class="major">
+-								<h2>Projects</h2>
+-								<p>Don't be upset with the results you didn't get from the work you didn't do.<br>
+-								- Random Redditor</p>
+-							</header>
+-							<p class="content">When I was a child my father told me if I am going to learn about something on one field, it is the only right way to do something on that one field to prove you done something and you aced that field. So in the field of knowledge I know I did some projects which ranges from Computer vision works along with web-dev projects to Data engineering works. And these are the work I did and result I got, showing off skills is one thing putting effort is the main thing in this field.</p>
+-									<a href="projects.html" class="button">Learn More about my projects</a>
+-								</section>
+-						</div>
++			<section class="panel" id="projects" data-name="Projects">
++				<p class="eyebrow">04 · Projects</p>
++				<h2>What I've built</h2>
++				<div class="cards">
++					<div class="card"><h3>Real-time censoring</h3><p>Turns explicit streaming content into family-friendly viewing.</p><div class="tags"><span class="tag">vision</span><span class="tag">NLP</span></div><a href="projects.html">Details →</a></div>
++					<div class="card"><h3>Emotion tweet detector</h3><p>Rates a tweet positive, negative or neutral.</p><div class="tags"><span class="tag">ML</span></div><a href="https://github.com/Dilan-16/">GitHub →</a></div>
++					<div class="card"><h3>Personal VPN</h3><p>Self-hosted OpenVPN on AWS EC2.</p><div class="tags"><span class="tag">AWS</span><span class="tag">OpenVPN</span></div><a href="https://hunterblog.netlify.app/post/openvpn/">Write-up →</a></div>
++					<div class="card"><h3>Project Kaizen</h3><p>Open-source smartwatch OS, kernel to UI.</p><div class="tags"><span class="tag">kernel</span><span class="tag">OS</span></div><a href="projects.html">Details →</a></div>
++				</div>
++			</section>
+ 
++			<section class="panel" id="writing" data-name="Writing">
++				<p class="eyebrow">05 · Writing</p>
++				<h2>Journals, reviews, write-ups</h2>
++				<p>Short stories, movie reviews, TV critiques and technical write-ups of my projects.</p>
++				<div class="btns">
++					<a class="btn primary" href="https://hunterblog.netlify.app/">Open the blog</a>
++					<a class="btn" href="https://hunterblog.netlify.app/post/openvpn/">OpenVPN post</a>
++				</div>
++			</section>
+ 
++			<section class="panel" id="contact" data-name="Contact">
++				<p class="eyebrow">06 · Contact</p>
++				<h2>Say hello</h2>
++				<p class="muted"><a href="mailto:dilanpoulouseuke@gmail.com">dilanpoulouseuke@gmail.com</a> · (+91) 63797 61756</p>
++				<form id="contact-form">
++					<label>Name<input name="name" type="text" autocomplete="name" required /></label>
++					<label>Email<input name="email" type="email" autocomplete="email" required /></label>
++					<label>Message<textarea name="message" required></textarea></label>
++					<button class="btn primary" type="submit">Open in my mail app</button>
++				</form>
++				<div class="btns">
++					<a class="btn" href="https://github.com/Dilan-16/">GitHub</a>
++					<a class="btn" href="https://www.linkedin.com/in/dilan-p-39496a1b6/">LinkedIn</a>
++					<a class="btn" href="https://www.instagram.com/dilan_x_fernando/">Instagram</a>
++				</div>
++			</section>
+ 
+-						<footer id="footer">
+-						<section>
+-							<h2>More</h2>
+-							<p>I have a great passion for writing as well. I occasionally keep journals to organize my thoughts, but beyond that, I delve into various content types. Whether it's short stories, movie reviews, or TV show critiques, I cover a wide range of topics. You should definitely check out my blogs.</p>
+-							<ul class="actions">
+-								<li><a href="https://hunterblog.netlify.app/" class="button">Blog website</a></li>
+-							</ul>
+-						</section>
+-						<section>
+-							<h2>Contact ?</h2>
+-							<dl class="alt">
+-								<dt>Phone</dt>
+-								<dd>(+91) 63797 61756</dd>
+-								<dt>Email</dt>
+-								<dd><a href="https://mail.google.com/mail/u/0/?fs=1&to=dilanpoulouseuke@gmail.com&tf=cm">dilanpoulouseuke@gmail.com</a></dd>
+-							</dl>
+-							<ul class="icons">
+-								<li><a href="https://github.com/Dilan-16/" class="icon brands fa-github alt"><span class="label">GitHub</span></a></li>
+-								<li><a href="https://www.linkedin.com/in/dilan-p-39496a1b6/" class="icon brands fa-linkedin alt"><span class="label">Linkedin</span></a></li>
+-								<li><a href="https://www.instagram.com/dilan_x_fernando/" class="icon brands fa-instagram alt"><span class="label">Instagram</span></a></li>
+-								<li><a href="https://hunterblog.netlify.app/" class="icon brands fa-dribbble alt"><span class="label">Blog</span></a></li>
+-							</ul>
+-						</section>
+-						<p class="copyright">&copy; DILAN 2024</p>
+-					</footer>
+-
+-			</div>
+-
+-		<!-- Scripts -->
+-			<script src="assets/js/jquery.min.js"></script>
+-			<script src="assets/js/jquery.scrollex.min.js"></script>
+-			<script src="assets/js/jquery.scrolly.min.js"></script>
+-			<script src="assets/js/browser.min.js"></script>
+-			<script src="assets/js/breakpoints.min.js"></script>
+-			<script src="assets/js/util.js"></script>
+-			<script src="assets/js/main.js"></script>
+-
+-	</body>
++		</main>
++	</div>
++	<div class="scroller"></div>
++</body>
+ </html>
+diff --git a/os.html b/os.html
+new file mode 100644
+index 0000000..75361be
+--- /dev/null
++++ b/os.html
+@@ -0,0 +1,144 @@
++<!DOCTYPE html>
++<html lang="en" data-theme="dark">
++<head>
++	<meta charset="utf-8" />
++	<meta name="viewport" content="width=device-width, initial-scale=1" />
++	<title>Dilan P | Portfolio</title>
++	<meta name="description" content="Dilan P - an interactive portfolio desktop covering AI, web development, cloud computing, operating systems and data engineering projects." />
++	<meta name="theme-color" content="#0b0c10" />
++	<meta property="og:title" content="Dilan P | Portfolio" />
++	<meta property="og:description" content="Explore my work like an operating system: windows, a dock and a terminal." />
++	<meta property="og:type" content="website" />
++	<link rel="preconnect" href="https://fonts.googleapis.com" />
++	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
++	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" />
++	<link rel="stylesheet" href="assets/css/os.css" />
++	<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
++	<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
++	<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
++	<link rel="manifest" href="site.webmanifest" />
++	<script src="assets/js/os.js" defer></script>
++</head>
++<body>
++	<div id="boot" aria-hidden="true"></div>
++
++	<div id="menubar">
++		<span class="logo">DILAN<b>OS</b></span>
++		<span class="right">
++			<a href="About.html" style="color:inherit;text-decoration:none" title="Plain-page version">classic view</a>
++			<button id="theme" type="button" aria-label="Switch theme">☾</button>
++			<span id="clock" aria-hidden="true"></span>
++		</span>
++	</div>
++
++	<main id="desktop">
++		<div id="hero">
++			<p class="eyebrow">Portfolio · v2026</p>
++			<h1>Learn stuff.<br /><span>Make stuff.</span></h1>
++			<p>Average guy with a knack for all things tasteful. Open anything on the dock, or press <kbd>`</kbd> for the terminal.</p>
++			<noscript><p><a href="About.html">About</a> · <a href="Field.html">Field</a> · <a href="projects.html">Projects</a> · <a href="DILAN P RESUME.pdf">CV</a></p></noscript>
++		</div>
++
++		<div id="icons"></div>
++
++		<!-- ABOUT -->
++		<section class="win" id="w-about" data-app="about" data-title="about.md" data-icon="👤" data-label="About" aria-label="About">
++			<div class="body">
++				<img class="portrait" src="images/403725047_1269252150407271_45899597499198618_n.jpg" alt="Portrait of Dilan" width="120" height="120" />
++				<h2>About me</h2>
++				<p>I've spent years honing my craft across various domains, tackling challenges through trial and error. When I feel I've learned something in one field, I build something in it, then move on to the next.</p>
++				<p>My mantra comes from Master Roshi: <em>work well, study well, play well, eat well, rest well.</em></p>
++				<div class="row">
++					<a class="btn primary" href="About.html">Read my full story</a>
++					<a class="btn" href="DILAN P RESUME.pdf">Curriculum Vitae</a>
++				</div>
++			</div>
++		</section>
++
++		<!-- FIELD -->
++		<section class="win" id="w-field" data-app="field" data-title="field/" data-icon="🧭" data-label="Field" aria-label="Field of knowledge">
++			<div class="body">
++				<h2>Field of knowledge</h2>
++				<div class="cards">
++					<div class="card"><h3>🧠 Artificial Intelligence</h3><p>NLP and computer vision, from emotion detection to real-time content filtering.</p></div>
++					<div class="card"><h3>💻 Web Development</h3><p>Responsive designs and seamless user experiences, self-taught and shipped since 2017.</p></div>
++					<div class="card"><h3>☁️ Cloud Computing</h3><p>Scalable, resilient architectures on AWS, Azure and Google Cloud.</p></div>
++					<div class="card"><h3>⚙️ Operating Systems</h3><p>Kernel development and file system design, learning systems from the ground up.</p></div>
++					<div class="card"><h3>🗄️ Data Engineering</h3><p>Data pipelines, ETL workflows and data warehousing concepts.</p></div>
++				</div>
++				<div class="row"><a class="btn" href="Field.html">Read more about each field</a></div>
++			</div>
++		</section>
++
++		<!-- SKILLS -->
++		<section class="win" id="w-skills" data-app="skills" data-title="skills.sh" data-icon="🛠️" data-label="Skills" aria-label="Skills">
++			<div class="body">
++				<h2>Stack I'm most familiar with</h2>
++				<ul class="chips">
++					<li class="chip"><img src="images/Tech/nextjs_Z1ag78q.webp" alt="" width="26" height="26" loading="lazy" />Next.js</li>
++					<li class="chip"><img src="images/Tech/typescript_Qxf5L.webp" alt="" width="26" height="26" loading="lazy" />TypeScript</li>
++					<li class="chip"><img src="images/Tech/figma_Z1UQCmG.webp" alt="" width="26" height="26" loading="lazy" />Figma</li>
++					<li class="chip"><img src="images/Tech/sass_o9QHM.webp" alt="" width="26" height="26" loading="lazy" />Sass</li>
++					<li class="chip"><img src="images/Tech/netlify_ztmJS.webp" alt="" width="26" height="26" loading="lazy" />Netlify</li>
++					<li class="chip"><img src="images/Tech/astro_Z22p3JT.webp" alt="" width="26" height="26" loading="lazy" />Astro</li>
++					<li class="chip"><img src="images/Tech/csharp_Z23P5lr.webp" alt="" width="26" height="26" loading="lazy" />C#</li>
++				</ul>
++			</div>
++		</section>
++
++		<!-- PROJECTS -->
++		<section class="win" id="w-projects" data-app="projects" data-title="projects/" data-icon="📁" data-label="Projects" aria-label="Projects">
++			<div class="body">
++				<h2>Projects</h2>
++				<p class="muted">"Don't be upset with the results you didn't get from the work you didn't do."</p>
++				<div class="cards">
++					<div class="card"><h3>Real-time censoring</h3><p>Streaming censor that turns explicit TV and movie content into family-friendly viewing.</p><div class="tags"><span class="tag">computer vision</span><span class="tag">NLP</span></div><a href="projects.html">Details →</a></div>
++					<div class="card"><h3>Emotion tweet detector</h3><p>ML model that rates a tweet as positive, negative or neutral.</p><div class="tags"><span class="tag">ML</span><span class="tag">NLP</span></div><a href="https://github.com/Dilan-16/">GitHub →</a></div>
++					<div class="card"><h3>Personal VPN</h3><p>Self-hosted OpenVPN on an AWS EC2 instance, no third-party provider.</p><div class="tags"><span class="tag">AWS EC2</span><span class="tag">OpenVPN</span></div><a href="https://hunterblog.netlify.app/post/openvpn/">Write-up →</a></div>
++					<div class="card"><h3>Project Kaizen</h3><p>Open-source smartwatch OS, from a customizable kernel to UI and app deployment.</p><div class="tags"><span class="tag">kernel</span><span class="tag">firmware</span></div><a href="projects.html">Details →</a></div>
++					<div class="card"><h3>This desktop</h3><p>Hand-built with HTML, CSS and vanilla JavaScript. No frameworks.</p><div class="tags"><span class="tag">JavaScript</span></div><a href="https://github.com/Dilan-16/">GitHub →</a></div>
++				</div>
++			</div>
++		</section>
++
++		<!-- WRITING -->
++		<section class="win" id="w-writing" data-app="writing" data-title="journal/" data-icon="✍️" data-label="Writing" aria-label="Writing">
++			<div class="body">
++				<h2>Writing</h2>
++				<p>Journals, short stories, movie reviews, TV critiques and technical write-ups.</p>
++				<div class="row">
++					<a class="btn primary" href="https://hunterblog.netlify.app/">Open the blog</a>
++					<a class="btn" href="https://hunterblog.netlify.app/post/openvpn/">Personal VPN with OpenVPN</a>
++				</div>
++			</div>
++		</section>
++
++		<!-- CONTACT -->
++		<section class="win" id="w-contact" data-app="contact" data-title="mail" data-icon="✉️" data-label="Contact" aria-label="Contact">
++			<div class="body">
++				<h2>Say hello</h2>
++				<p class="muted"><a href="mailto:dilanpoulouseuke@gmail.com">dilanpoulouseuke@gmail.com</a> · (+91) 63797 61756</p>
++				<form id="contact-form">
++					<label>Name<input name="name" type="text" autocomplete="name" required /></label>
++					<label>Email<input name="email" type="email" autocomplete="email" required /></label>
++					<label>Message<textarea name="message" required></textarea></label>
++					<button class="btn primary" type="submit">Open in my mail app</button>
++				</form>
++				<div class="row">
++					<a class="btn" href="https://github.com/Dilan-16/">GitHub</a>
++					<a class="btn" href="https://www.linkedin.com/in/dilan-p-39496a1b6/">LinkedIn</a>
++					<a class="btn" href="https://www.instagram.com/dilan_x_fernando/">Instagram</a>
++				</div>
++			</div>
++		</section>
++
++		<!-- TERMINAL -->
++		<section class="win" id="w-terminal" data-app="terminal" data-title="dilan@portfolio: ~" data-icon="⌨️" data-label="Terminal" aria-label="Terminal">
++			<div class="term" id="term" role="log" aria-live="polite"></div>
++		</section>
++	</main>
++
++	<nav id="dock" aria-label="Apps"></nav>
++	<footer class="sr-only" style="position:absolute;left:-999px">&copy; DILAN 2026</footer>
++</body>
++</html>
+diff --git a/projects.html b/projects.html
+index f5f5fdf..1b1e328 100644
+--- a/projects.html
++++ b/projects.html
+@@ -1,55 +1,56 @@
+-<!DOCTYPE HTML>
+-<html>
+-	<head>
+-		<title>DILAN - PROJECTS</title>
+-		<meta charset="utf-8" />
+-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+-		<link rel="stylesheet" href="assets/css/main.css" />
+-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+-		<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+-		<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+-		<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+-		<link rel="manifest" href="site.webmanifest">
+-	</head>
+-	<body class="is-preload">
+-<!-- Header -->
+-<div id="wrapper">
+-
+-	<!-- Header -->
+-		<header id="header" class="alt">
+-			<div class="logo"><span class="glitch"  data-glitch="PROJECTS">PROJECTS</span></div>
+-			<p>Make.</p>
+-		</header>
+-	<!-- Nav -->
+-	<header id="Header" >
+-		<nav id="nav">
+-			<ul>
+-				<li><a href="index.html" class="active">HOME</a></li>						</ul>
+-			</nav>
++<!DOCTYPE html>
++<html lang="en" data-theme="dark">
++<head>
++	<meta charset="utf-8" />
++	<meta name="viewport" content="width=device-width, initial-scale=1" />
++	<title>Projects | Dilan P</title>
++	<meta name="description" content="Dilan P - portfolio covering AI, web development, cloud computing, operating systems and data engineering projects." />
++	<meta name="theme-color" content="#0d0e11" />
++	<meta property="og:title" content="Dilan P | Portfolio" />
++	<meta property="og:description" content="AI, web development, cloud, operating systems and data engineering projects." />
++	<meta property="og:type" content="website" />
++	<link rel="preconnect" href="https://fonts.googleapis.com" />
++	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
++	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" />
++	<link rel="stylesheet" href="assets/css/site.css" />
++	<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
++	<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
++	<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
++	<link rel="manifest" href="site.webmanifest" />
++	<script src="assets/js/site.js"></script>
++</head>
++<body>
++<header class="site-nav">
++		<div class="container">
++			<a class="brand" href="index.html">DILAN</a>
++			<ul class="nav-links">
++				<li><a href="index.html?open=about">About</a></li>
++				<li><a href="index.html?open=field">Field</a></li>
++				<li><a href="index.html?open=skills">Skills</a></li>
++				<li><a href="index.html?open=projects">Projects</a></li>
++				<li><a href="index.html?open=writing">Writing</a></li>
++				<li><a href="index.html?open=contact">Contact</a></li>
++				<li><button class="theme-toggle" type="button" aria-label="Switch theme"></button></li>
++			</ul>
++		</div>
+ 	</header>
+-
+-	<br>
+-	<div id="main">
+-
+-	<!-- Content -->
+-		<section id="content" class="main">
++<main id="main"><section class="page-title"><div class="container"><p class="eyebrow">Make.</p><h1 style="font-size:clamp(2rem,5vw,3.2rem)">Projects</h1></div></section>
++<section><div class="container article">
+ 			<div class="content">
+-                <header class="major">
+-                    <h2>Artificial Intellienge</h2>
+-                </header>
++                <h2>Artificial Intelligence</h2>
+             </div>
+-			<p>There are 2 projects i dedicatedly devloped in this domain under the sub category of computer vision and natural language processing.</p> 
++			<p>There are 2 projects I dedicatedly developed in this domain under the sub category of computer vision and natural language processing.</p> 
+ 				<p>Those 2 are 
+ 					<ul><li>Real time censoring</li>
+ 					<li>Emotion tweet detector </li></ul>
+ 			<h3>1. Real time censoring</h3>
+ 			<p>This project is solely work on my own and the findings, how it possibly works or the way it works are entirely determined by me.</p>
+-			<p><u>SCOPE</u> : The real scope of this project is to implement censor based system on streamming networks to convert the explicit contents on tv or any movies into family oriented content, Which could really come in handy when you are watching with family.
++			<p><u>SCOPE</u> : The real scope of this project is to implement censor based system on streaming networks to convert the explicit contents on tv or any movies into family oriented content, Which could really come in handy when you are watching with family.
+ 			<br><br><u>WORKING</u> : Working is made simple as the sensor's function is governed by three constraints. 
+-			<ul><li>When there is a explicit scene such as kiss scene or nude scene or cuss words, it gets trimed as seemless.</li>
++			<ul><li>When there is a explicit scene such as kiss scene or nude scene or cuss words, it gets trimmed seamlessly.</li>
+ 			<li>If the explicit scene is pivotal to the movie or serves as a turning point in the story, it undergoes automatic CGI enhancement to seamlessly integrate it.  </li>
+ 		<li>On the note of using the computer graphics it is basically reverse engineering the Deepfake algorithm.</li></ul>
+-				<p>How it's done is by the implementation of computer vision and NLP algorithms to learn more about it read my reasearch work on this here.</p>
++				<p>How it's done is by the implementation of computer vision and NLP algorithms to learn more about it read my research work on this here.</p>
+ 			</p>
+ 			<h3>2. Emotion tweet detector</h3>
+ 			<p>I wouldn't say this project is solely developed by me. As part of my learning journey in the field of Artificial Intelligence, this project is an exciting endeavor focusing on emotion detection.</p>
+@@ -57,71 +58,37 @@
+ 			<p><u>WORKING</u> : The process resembles Google's Teachable Machine. We provide the necessary tweet data to train the model, enabling it to recognize emotions in new tweets based on the patterns it learned from the training data.</p>
+ 			<p>More about it can be found on my github page, checkout and mess with it as much you like.</p>
+ 			
+-			<header class="major">
+-				<h2>Web Devlopment</h2>
+-			</header>
++			<h2>Web Development</h2>
+ 			
+-			<p>Starting from creating a simple web page design with the help of HTML, CSS and javascript I have honed my skills in web develpoment by learning through the development and depolyment all on my own since 2017  </p>
++			<p>Starting from creating a simple web page design with the help of HTML, CSS and javascript I have honed my skills in web development by learning through the development and deployment all on my own since 2017  </p>
+ 			<p>I could say this website one of the proof of learning but more can be opt on down, <a href="https://github.com/Dilan-16/">check it out please</a> </p>
+ 			
+-			<header class="major">
+ 			<h2>Cloud Computing</h2>
+-		</header>
+ 			<p>Due to financial constraint I mostly relied on the free trial and learned most of the cloud on the specific period of time with specific cloud services that met the requirements of my projects. </p>
+ 			<h3>Personal Virtual Private Network</h3>
+-			<p>As you may know VPN works by establishing a digital connection between your computer and a remote server owned by a VPN provider, Here we are not relaying on any third party VPN provider as we are creating a remote server on our own by cloud computing services. </p>
+-			<p><u>WORKING</u> : For starters we are cretaing an Virtual machine on the Cloud server, it is called EC2 Instance in AWS. Through we generate a key pair for SSH access. </p>
++			<p>As you may know VPN works by establishing a digital connection between your computer and a remote server owned by a VPN provider, Here we are not relying on any third party VPN provider as we are creating a remote server on our own by cloud computing services. </p>
++			<p><u>WORKING</u> : For starters we are creating a virtual machine on the Cloud server, it is called EC2 Instance in AWS. Through we generate a key pair for SSH access. </p>
+ 			<p>Now for the big part we are using the Opensource OpenVPN which creates a secure tunnel for data traffic to pass between the VPN client and server. Which makes its accessible so easy. </p>
+ 			<p>I've documented the entire process in a blog post which can be found in my <a href="https://hunterblog.netlify.app/post/openvpn/">blog.</a></p>
+ 			
+-			<header class="major">
+-			<h2>Operating System</h2></header>
++			<h2>Operating System</h2>
+ 			<h3>Smart Watch Open source OS - Project Kaizen</h3>
+ 			<p>This project has been on my mind for a long time, and I'm still experimenting with various aspects of it, ranging from kernel development to firmware connections to building an operating system. </p>
+-			<p>As everyone knows, Apple, Google, and Samsung dominate the smartwatch industry. One of the key factors contributing to their success in the wearables market is the wide variety of options they offer in their watch operating systems. These OSs are optimized to deliver fast and accurate results on relatively limited hardware, particularly in terms of health-related functionalities. Which ranges from offering all health related options on a small system which is more optimized to work as fast and give accurated results on less likely hardware. </p>
++			<p>As everyone knows, Apple, Google, and Samsung dominate the smartwatch industry. One of the key factors contributing to their success in the wearables market is the wide variety of options they offer in their watch operating systems. These OSs are optimized to deliver fast and accurate results on relatively limited hardware, particularly in terms of health-related functionalities. Which ranges from offering all health related options on a small system which is more optimized to work as fast and give accurate results on less likely hardware. </p>
+ 			<p>The answer depends on the perfection of stuff they are doing is mainly because of the R&D which makes all of this possible. But what they are doing is mostly closed source work as we never know the architecture on which the OS is built upon. This project which is an open source of building the OS with the ground architecture from building a customizable kernel to designing the user interface to deploying the apps to it. </p>
+ 			 
+ 
+-		</section>
+-
+-</div>
+-				<!-- Footer -->
+-				<footer id="footer">
+-					<section>
+-						<h2>More</h2>
+-						<p>I have a great passion for writing as well. I occasionally keep journals to organize my thoughts, but beyond that, I delve into various content types. Whether it's short stories, movie reviews, or TV show critiques, I cover a wide range of topics. You should definitely check out my blogs.</p>
+-						<ul class="actions">
+-							<li><a href="https://hunterblog.netlify.app/" class="button">Blog website</a></li>
+-						</ul>
+-					</section>
+-					<section>
+-						<h2>Contact ?</h2>
+-						<dl class="alt">
+-							<dt>Phone</dt>
+-							<dd>(+91) 63797 61756</dd>
+-							<dt>Email</dt>
+-							<dd><a href="https://mail.google.com/mail/u/0/?fs=1&to=dilanpoulouseuke@gmail.com&tf=cm">dilanpoulouseuke@gmail.com</a></dd>
+-						</dl>
+-						<ul class="icons">
+-							<li><a href="https://github.com/Dilan-16/" class="icon brands fa-github alt"><span class="label">GitHub</span></a></li>
+-							<li><a href="https://www.linkedin.com/in/dilan-p-39496a1b6/" class="icon brands fa-linkedin alt"><span class="label">Linkedin</span></a></li>
+-							<li><a href="https://www.instagram.com/dilan_x_fernando/" class="icon brands fa-instagram alt"><span class="label">Instagram</span></a></li>
+-							<li><a href="https://hunterblog.netlify.app/" class="icon brands fa-dribbble alt"><span class="label">Blog</span></a></li>
+-						</ul>
+-					</section>
+-						<p class="copyright">&copy; DILAN 2024</p>
+-					</footer>
+-
+-			</div>
+-
+-		<!-- Scripts -->
+-			<script src="assets/js/jquery.min.js"></script>
+-			<script src="assets/js/jquery.scrollex.min.js"></script>
+-			<script src="assets/js/jquery.scrolly.min.js"></script>
+-			<script src="assets/js/browser.min.js"></script>
+-			<script src="assets/js/breakpoints.min.js"></script>
+-			<script src="assets/js/util.js"></script>
+-			<script src="assets/js/main.js"></script>
+-
+-	</body>
+-</html>
+\ No newline at end of file
++		</div></section></main>
++<footer class="site-footer">
++		<div class="container">
++			<span>&copy; DILAN 2026</span>
++			<ul class="socials">
++				<li><a href="https://github.com/Dilan-16/">GitHub</a></li>
++				<li><a href="https://www.linkedin.com/in/dilan-p-39496a1b6/">LinkedIn</a></li>
++				<li><a href="https://www.instagram.com/dilan_x_fernando/">Instagram</a></li>
++				<li><a href="https://hunterblog.netlify.app/">Blog</a></li>
++			</ul>
++		</div>
++	</footer>
++</body>
++</html>
