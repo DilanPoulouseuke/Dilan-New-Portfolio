@@ -1,185 +1,126 @@
-<!DOCTYPE HTML>
-<html>
-	<head>
-		<title>DILAN</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-		<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-		<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-		<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-		<link rel="manifest" href="site.webmanifest">
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Dilan P | Portfolio</title>
+	<meta name="description" content="Dilan P - a 3D, fly-through portfolio covering AI, web development, cloud computing, operating systems and data engineering projects." />
+	<meta name="theme-color" content="#07080d" />
+	<meta property="og:title" content="Dilan P | Portfolio" />
+	<meta property="og:description" content="Scroll to fly through my work in 3D space." />
+	<meta property="og:type" content="website" />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" />
+	<link rel="stylesheet" href="assets/css/space.css" />
+	<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+	<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+	<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+	<link rel="manifest" href="site.webmanifest" />
+	<script src="assets/js/space.js" defer></script>
+</head>
+<body>
+	<div id="hud-top">
+		<a class="brand" href="index.html">DILAN<b>.</b></a>
+		<div class="hud-links">
+			<a href="os.html">desktop mode</a>
+			<a href="About.html">classic pages</a>
+			<button id="theme" type="button" aria-label="Switch theme">☾</button>
+		</div>
+	</div>
+	<nav id="rail" aria-label="Sections"></nav>
+	<div id="hint">scroll to fly · arrow keys work too</div>
+	<div id="depth" aria-hidden="true"></div>
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+	<div id="space">
+		<main id="world">
 
-				<!-- Header -->
-					<header id="header" class="alt">
-						<div class="logo"><span class="glitch"  data-glitch="DILAN">DILAN</span></div>
-						<p>Average guy with a knack for all things tasteful</p>
-					</header>
-				<!-- Nav -->
-				<header id="Header" >
-					<nav id="nav">
-						<ul>
-							<li><a href="#intro" class="active">HOME</a></li>
-							<li><a href="#first" class="active">FIELD</a></li>
-							<li><a href="#second" class="active">SKILSS</a></li>
-						    <li><a href="#third" class="active">PROJECTS</a></li>						
-						</ul>
-						</nav>
-				</header>
-				<br>
-				<!-- Main -->
-				<div id="main">
+			<section class="panel hero" data-name="Start">
+				<p class="eyebrow">Portfolio · 2026</p>
+				<h1>Learn stuff.<br /><span>Make stuff.</span></h1>
+				<p class="lead">Average guy with a knack for all things tasteful. Scroll to travel through my work.</p>
+				<div class="btns">
+					<a class="btn primary" href="#projects" data-go="projects">Fly to projects</a>
+					<a class="btn" href="DILAN P RESUME.pdf">Curriculum Vitae</a>
+				</div>
+			</section>
 
-					<!-- Introduction -->
-						<section id="intro" class="main inactive">
-							<div class="spotlight">
-								<div class="content">
-									<header class="major">
-										<h2>About Me</h2>
-									</header>
-									<p>I've spent years honing my craft in working across various domains and tackling a multitude of challenges through trial and error method.</p>
-									<ul class="actions">
-										<li><a href="About.html" class="button">Learn More</a></li>
-										<li><a href="DILAN P RESUME.pdf" class="button">Curriculum Vitae</a></li>
-									</ul>
-								</div>
-								<span class="image"><img src="images/403725047_1269252150407271_45899597499198618_n.jpg" alt=""></span>
-							</div>
-						</section>
-				
-					<!-- First Section -->
-						<section id="first" class="main special inactive">
-							<header class="major">
-								<h2>Field of Knowledge</h2>
-							</header>
-							<ul class="features">
-								<li>
-									<span class="icon solid major style1 fa-brain"></span>
-									<h3>Artificial Intelligence</h3>
-									<p>AI enthusiast in developing cutting-edge AI solutions, from natural language processing to computer vision. </p>
-								</li>
-								<li>
-									<span class="icon solid major style3 fa-code"></span>
-									<h3>Web Devlopment</h3>
-									<p>I thrive on bringing creative ideas to life in the digital realm. From responsive designs to seamless user experiences.</p>
-								</li><li>
-									<i class="icon solid major style4 fa fa-cloud"></i>										
-									<h3>Cloud Computing</h3>
-									<p>Skilled in designing scalable and resilient cloud architectures using leading platforms like AWS, Azure, and Google Cloud.</p>
-								</li>
-								<li>
-									<i class="icon solid major style12 fa fa-microchip"></i>										
-									<h3>Operating System</h3>
-									<p>Diving deep into operating systems, learning the ins and outs of how they work and how to build them. I've tackled everything from kernel development to file system design.</p>
-								</li>
-								<li>
-									<i class="icon solid major style6 fa fa-database"></i>										
-									<h3>Data engineering</h3>
-									<p>Diving deep into operating systems, learning the ins and outs of how they work and how to build them. I've tackled everything from kernel development to file system design.</p>
-								</li>
-							</ul>
-							<footer class="major">
-								<ul class="actions special">
-									<li><a href="Field.html" class="button">Learn More</a></li>
-								</ul>
-							</footer>
-						</section>
-				
-				
-		
-						<section id="second" class="main special">
-							<header class="major">
-								<h2>Skills</h2>
-								<section class="tech-stack section gradient-top astro-3JVNOSA3">
-									<div class="container astro-3JVNOSA3">
-									  <div class="subtitle astro-3JVNOSA3">
-										I'm most familiar with this stack:
-									  </div>
-									  
-									  <div class="tech-stack-icons astro-LDGDDRD7">
-								
-								   <div class="tech-stack-icon astro-IKZ5TM2W tech-stack-icon--dark" data-aos="fade-up" data-aos-delay="550" style="--color: #2E302C;">
-									  <img fit="contain" background="#2E302C" alt="" class="astro-IKZ5TM2W" width="48" height="48" src="images\Tech\nextjs_Z1ag78q.webp" loading="lazy" decoding="async">
-									  <div class="tech-stack-icon__text astro-IKZ5TM2W" style="--color: #2E302C;">Next.js</div>
-								  </div><div class="tech-stack-icon astro-IKZ5TM2W tech-stack-icon--small-text" data-aos="fade-up" data-aos-delay="600" style="--color: #2E302C;">
-									  <img fit="contain" background="#2E302C" alt="" class="astro-IKZ5TM2W" width="48" height="48" src="images\Tech\typescript_Qxf5L.webp" loading="lazy" decoding="async">
-									  <div class="tech-stack-icon__text astro-IKZ5TM2W" style="--color: #2E302C;">TypeScript</div>
-								  </div>
-								  <div class="tech-stack-icon astro-IKZ5TM2W" data-aos="fade-up" data-aos-delay="750" style="--color: #161616;">
-									  <img fit="contain" background="#161616" alt="" class="astro-IKZ5TM2W" width="48" height="48" src="images\Tech\figma_Z1UQCmG.webp" loading="lazy" decoding="async">
-									  <div class="tech-stack-icon__text astro-IKZ5TM2W" style="--color: #161616;">Figma</div>
-								  </div><div class="tech-stack-icon astro-IKZ5TM2W" data-aos="fade-up" data-aos-delay="800" style="--color: #CD6799;">
-									  <img fit="contain" background="#CD6799" alt="" class="astro-IKZ5TM2W" width="48" height="48" src="images\Tech\sass_o9QHM.webp" loading="lazy" decoding="async">
-									  <div class="tech-stack-icon__text astro-IKZ5TM2W" style="--color: #CD6799;">Sass</div>
-								  </div><div class="tech-stack-icon astro-IKZ5TM2W tech-stack-icon--dark" data-aos="fade-up" data-aos-delay="850" style="--color: #00C7B7;">
-									  <img fit="contain" background="#00C7B7" alt="" class="astro-IKZ5TM2W" width="48" height="48" src="images\Tech\netlify_ztmJS.webp" loading="lazy" decoding="async">
-									  <div class="tech-stack-icon__text astro-IKZ5TM2W" style="--color: #00C7B7;">Netlify</div>
-								  </div><div class="tech-stack-icon astro-IKZ5TM2W tech-stack-icon--dark" data-aos="fade-up" data-aos-delay="900" style="--color: #FFD700;">
-									  <img fit="contain" background="#FFD700" alt="" class="astro-IKZ5TM2W" width="48" height="48" src="images\Tech\astro_Z22p3JT.webp" loading="lazy" decoding="async">
-									  <div class="tech-stack-icon__text astro-IKZ5TM2W" style="--color: #FFD700;">Astro</div>
-								  </div><div class="tech-stack-icon astro-IKZ5TM2W" data-aos="fade-up" data-aos-delay="950" style="--color: #9B4F96;">
-									  <img fit="contain" background="#9B4F96" alt="" class="astro-IKZ5TM2W" width="48" height="48" src="images\Tech\csharp_Z23P5lr.webp" loading="lazy" decoding="async">
-									  <div class="tech-stack-icon__text astro-IKZ5TM2W" style="--color: #9B4F96;">C#</div>
-								  </div>
-									</section></header></section>
+			<section class="panel" id="about" data-name="About">
+				<p class="eyebrow">01 · About</p>
+				<img class="portrait" src="images/403725047_1269252150407271_45899597499198618_n.jpg" alt="Portrait of Dilan" width="110" height="110" />
+				<h2>Years of trial and error</h2>
+				<p>I've spent years honing my craft across various domains, tackling challenges through trial and error. When I've learned something in one field, I build something in it, then move on to the next.</p>
+				<p class="muted">Mantra from Master Roshi: work well, study well, play well, eat well, rest well.</p>
+				<div class="btns"><a class="btn" href="About.html">Read my story</a></div>
+			</section>
 
+			<section class="panel" id="field" data-name="Field">
+				<p class="eyebrow">02 · Field of knowledge</p>
+				<h2>Where I spend my time</h2>
+				<div class="cards">
+					<div class="card"><h3>🧠 Artificial Intelligence</h3><p>NLP and computer vision.</p></div>
+					<div class="card"><h3>💻 Web Development</h3><p>Self-taught, shipping since 2017.</p></div>
+					<div class="card"><h3>☁️ Cloud Computing</h3><p>AWS, Azure and Google Cloud.</p></div>
+					<div class="card"><h3>⚙️ Operating Systems</h3><p>Kernels and file systems.</p></div>
+					<div class="card"><h3>🗄️ Data Engineering</h3><p>Pipelines, ETL, warehousing.</p></div>
+				</div>
+				<div class="btns"><a class="btn" href="Field.html">More detail</a></div>
+			</section>
 
+			<section class="panel" id="skills" data-name="Skills">
+				<p class="eyebrow">03 · Skills</p>
+				<h2>Stack I'm most familiar with</h2>
+				<ul class="chips">
+					<li class="chip"><img src="images/Tech/nextjs_Z1ag78q.webp" alt="" width="24" height="24" loading="lazy" />Next.js</li>
+					<li class="chip"><img src="images/Tech/typescript_Qxf5L.webp" alt="" width="24" height="24" loading="lazy" />TypeScript</li>
+					<li class="chip"><img src="images/Tech/figma_Z1UQCmG.webp" alt="" width="24" height="24" loading="lazy" />Figma</li>
+					<li class="chip"><img src="images/Tech/sass_o9QHM.webp" alt="" width="24" height="24" loading="lazy" />Sass</li>
+					<li class="chip"><img src="images/Tech/netlify_ztmJS.webp" alt="" width="24" height="24" loading="lazy" />Netlify</li>
+					<li class="chip"><img src="images/Tech/astro_Z22p3JT.webp" alt="" width="24" height="24" loading="lazy" />Astro</li>
+					<li class="chip"><img src="images/Tech/csharp_Z23P5lr.webp" alt="" width="24" height="24" loading="lazy" />C#</li>
+				</ul>
+			</section>
 
-								<section id="third" class="main special">
-							<header class="major">
-								<h2>Projects</h2>
-								<p>Don't be upset with the results you didn't get from the work you didn't do.<br>
-								- Random Redditor</p>
-							</header>
-							<p class="content">When I was a child my father told me if I am going to learn about something on one field, it is the only right way to do something on that one field to prove you done something and you aced that field. So in the field of knowledge I know I did some projects which ranges from Computer vision works along with web-dev projects to Data engineering works. And these are the work I did and result I got, showing off skills is one thing putting effort is the main thing in this field.</p>
-									<a href="projects.html" class="button">Learn More about my projects</a>
-								</section>
-						</div>
+			<section class="panel" id="projects" data-name="Projects">
+				<p class="eyebrow">04 · Projects</p>
+				<h2>What I've built</h2>
+				<div class="cards">
+					<div class="card"><h3>Real-time censoring</h3><p>Turns explicit streaming content into family-friendly viewing.</p><div class="tags"><span class="tag">vision</span><span class="tag">NLP</span></div><a href="projects.html">Details →</a></div>
+					<div class="card"><h3>Emotion tweet detector</h3><p>Rates a tweet positive, negative or neutral.</p><div class="tags"><span class="tag">ML</span></div><a href="https://github.com/Dilan-16/">GitHub →</a></div>
+					<div class="card"><h3>Personal VPN</h3><p>Self-hosted OpenVPN on AWS EC2.</p><div class="tags"><span class="tag">AWS</span><span class="tag">OpenVPN</span></div><a href="https://hunterblog.netlify.app/post/openvpn/">Write-up →</a></div>
+					<div class="card"><h3>Project Kaizen</h3><p>Open-source smartwatch OS, kernel to UI.</p><div class="tags"><span class="tag">kernel</span><span class="tag">OS</span></div><a href="projects.html">Details →</a></div>
+				</div>
+			</section>
 
+			<section class="panel" id="writing" data-name="Writing">
+				<p class="eyebrow">05 · Writing</p>
+				<h2>Journals, reviews, write-ups</h2>
+				<p>Short stories, movie reviews, TV critiques and technical write-ups of my projects.</p>
+				<div class="btns">
+					<a class="btn primary" href="https://hunterblog.netlify.app/">Open the blog</a>
+					<a class="btn" href="https://hunterblog.netlify.app/post/openvpn/">OpenVPN post</a>
+				</div>
+			</section>
 
+			<section class="panel" id="contact" data-name="Contact">
+				<p class="eyebrow">06 · Contact</p>
+				<h2>Say hello</h2>
+				<p class="muted"><a href="mailto:dilanpoulouseuke@gmail.com">dilanpoulouseuke@gmail.com</a> · (+91) 63797 61756</p>
+				<form id="contact-form">
+					<label>Name<input name="name" type="text" autocomplete="name" required /></label>
+					<label>Email<input name="email" type="email" autocomplete="email" required /></label>
+					<label>Message<textarea name="message" required></textarea></label>
+					<button class="btn primary" type="submit">Open in my mail app</button>
+				</form>
+				<div class="btns">
+					<a class="btn" href="https://github.com/Dilan-16/">GitHub</a>
+					<a class="btn" href="https://www.linkedin.com/in/dilan-p-39496a1b6/">LinkedIn</a>
+					<a class="btn" href="https://www.instagram.com/dilan_x_fernando/">Instagram</a>
+				</div>
+			</section>
 
-						<footer id="footer">
-						<section>
-							<h2>More</h2>
-							<p>I have a great passion for writing as well. I occasionally keep journals to organize my thoughts, but beyond that, I delve into various content types. Whether it's short stories, movie reviews, or TV show critiques, I cover a wide range of topics. You should definitely check out my blogs.</p>
-							<ul class="actions">
-								<li><a href="https://hunterblog.netlify.app/" class="button">Blog website</a></li>
-							</ul>
-						</section>
-						<section>
-							<h2>Contact ?</h2>
-							<dl class="alt">
-								<dt>Phone</dt>
-								<dd>(+91) 63797 61756</dd>
-								<dt>Email</dt>
-								<dd><a href="https://mail.google.com/mail/u/0/?fs=1&to=dilanpoulouseuke@gmail.com&tf=cm">dilanpoulouseuke@gmail.com</a></dd>
-							</dl>
-							<ul class="icons">
-								<li><a href="https://github.com/Dilan-16/" class="icon brands fa-github alt"><span class="label">GitHub</span></a></li>
-								<li><a href="https://www.linkedin.com/in/dilan-p-39496a1b6/" class="icon brands fa-linkedin alt"><span class="label">Linkedin</span></a></li>
-								<li><a href="https://www.instagram.com/dilan_x_fernando/" class="icon brands fa-instagram alt"><span class="label">Instagram</span></a></li>
-								<li><a href="https://hunterblog.netlify.app/" class="icon brands fa-dribbble alt"><span class="label">Blog</span></a></li>
-							</ul>
-						</section>
-						<p class="copyright">&copy; DILAN 2024</p>
-					</footer>
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+		</main>
+	</div>
+	<div class="scroller"></div>
+</body>
 </html>
