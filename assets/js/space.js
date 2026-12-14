@@ -21,13 +21,96 @@
 
 	/* Spatial mode */
 	var world = $('#world'), panels = $$('.panel', world), N = panels.length;
+	var space = $('#space');
+	var hoverClass = 'spatial-hover', hoveredControl = null, hoveredCard = null;
+	var controlSelector = '.panel.near a[href], .panel.near button:not([disabled]), .panel.near input:not([disabled]), .panel.near select:not([disabled]), .panel.near textarea:not([disabled]), .panel.near label, .panel.near [role="button"], .panel.near [tabindex]:not([tabindex="-1"])';
+	function isSceneLayer(target) {
+		return space.contains(target) || !!(target.closest && target.closest('.scroller'));
+	}
+	function findControlAt(x, y) {
+		var controls = $$(controlSelector, world);
+		for (var i = controls.length - 1; i >= 0; i--) {
+			var rect = controls[i].getBoundingClientRect();
+			var panelRect = controls[i].closest('.panel').getBoundingClientRect();
+			if (x >= rect.left && x <= rect.right && y >= rect.top && y <= rect.bottom &&
+				x >= panelRect.left && x <= panelRect.right && y >= panelRect.top && y <= panelRect.bottom) return controls[i];
+		}
+		return null;
+	}
+	function findPanelAt(x, y) {
+		var activePanels = $$('.panel.near', world);
+		for (var i = 0; i < activePanels.length; i++) {
+			var rect = activePanels[i].getBoundingClientRect();
+			if (x >= rect.left && x <= rect.right && y >= rect.top && y <= rect.bottom) return activePanels[i];
+		}
+		return null;
+	}
+	function updateHoveredControl(control) {
+		if (hoveredControl === control) return;
+		if (hoveredControl) hoveredControl.classList.remove(hoverClass);
+		hoveredControl = control;
+		if (hoveredControl) hoveredControl.classList.add(hoverClass);
+		var handCursor = control && (/^(A|BUTTON|LABEL|SELECT)$/.test(control.tagName) ||
+			control.getAttribute('role') === 'button' || control.hasAttribute('tabindex') ||
+			(control.tagName === 'INPUT' && /^(button|submit|reset|checkbox|radio|file|color|range|image)$/i.test(control.type)));
+		var textCursor = control && !handCursor && /^(INPUT|TEXTAREA)$/.test(control.tagName);
+		root.classList.toggle('spatial-pointer', !!handCursor);
+		root.classList.toggle('spatial-text', !!textCursor);
+	}
+	function updateHoveredCard(card) {
+		if (hoveredCard === card) return;
+		if (hoveredCard) hoveredCard.classList.remove(hoverClass);
+		hoveredCard = card;
+		if (hoveredCard) hoveredCard.classList.add(hoverClass);
+	}
+
+	// Pointer and wheel events can land on scene layers instead of their transformed controls.
+	document.addEventListener('click', function (e) {
+		if (e.button !== 0 || !isSceneLayer(e.target)) return;
+		if (e.target.closest && e.target.closest(controlSelector)) return;
+		var control = findControlAt(e.clientX, e.clientY);
+		if (!control) return;
+		if (control.tagName === 'A' && (e.ctrlKey || e.metaKey || e.shiftKey)) {
+			window.open(control.href, '_blank', 'noopener');
+			return;
+		}
+		if (/^(INPUT|SELECT|TEXTAREA)$/.test(control.tagName)) control.focus();
+		control.click();
+	});
+	document.addEventListener('wheel', function (e) {
+		if (!isSceneLayer(e.target)) return;
+		var panel = findPanelAt(e.clientX, e.clientY);
+		if (!panel || panel.scrollHeight <= panel.clientHeight || panel.contains(e.target)) return;
+		panel.scrollTop += e.deltaY;
+		e.preventDefault();
+	}, false);
+	document.addEventListener('pointermove', function (e) {
+		var targetControl = e.target.closest && e.target.closest(controlSelector);
+		updateHoveredControl(isSceneLayer(e.target) && !targetControl ? findControlAt(e.clientX, e.clientY) : null);
+		var targetCard = e.target.closest && e.target.closest('.panel.near .card');
+		if (isSceneLayer(e.target) && !targetCard) {
+			var cards = $$('.panel.near .card', world);
+			for (var i = cards.length - 1; i >= 0; i--) {
+				var rect = cards[i].getBoundingClientRect();
+				if (e.clientX >= rect.left && e.clientX <= rect.right && e.clientY >= rect.top && e.clientY <= rect.bottom) {
+					targetCard = cards[i];
+					break;
+				}
+			}
+		}
+		updateHoveredCard(isSceneLayer(e.target) ? targetCard : null);
+	});
+	window.addEventListener('blur', function () {
+		updateHoveredControl(null);
+		updateHoveredCard(null);
+	});
 	var GAP = 1100, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 	root.classList.add('spatial');
 
-	var W = innerWidth, H = innerHeight, narrow = W < 700;
+	var W = innerWidth, H = innerHeight, narrow = W < 1000;
 	var xs = [0, -.2, .2, -.18, .18, -.2, 0], ys = [0, -10, 20, -20, 10, 0, 0];
 	function layout() {
-		W = innerWidth; H = innerHeight; narrow = W < 700;
+		W = innerWidth; H = innerHeight; narrow = W < 1000;
 		panels.forEach(function (p, i) {
 			var x = narrow ? 0 : (xs[i] || 0) * W, y = narrow ? 0 : (ys[i] || 0);
 			p.style.transform = 'translate3d(' + x + 'px,' + y + 'px,' + (-i * GAP) + 'px) translate(-50%,-50%)';
@@ -107,6 +190,7 @@
 	/* Input */
 	addEventListener('pointermove', function (e) {
 		if (e.pointerType === 'touch' || reduce) return;
+		if (findPanelAt(e.clientX, e.clientY)) { tpx = px; tpy = py; return; }
 		tpx = (e.clientX / W - .5) * 7; tpy = -(e.clientY / H - .5) * 5;
 	});
 	document.addEventListener('keydown', function (e) {
