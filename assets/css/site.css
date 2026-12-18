@@ -160,3 +160,11 @@ textarea { min-height: 140px; resize: vertical; }
 	.reveal { opacity: 1; transform: none; transition: none; }
 	.card { transition: none; }
 }
+
+/* Case-study tables and inline code */
+.article table { width: 100%; border-collapse: collapse; font-size: .92rem; margin: 1rem 0 1.4rem; }
+.article th, .article td { text-align: left; padding: .6rem .7rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.article th { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; }
+.article code { font: .88em ui-monospace, Menlo, Consolas, monospace; background: var(--bg-2); padding: .1em .4em; border-radius: 6px; }
+.article ol { padding-left: 1.3rem; }
+@media (max-width: 600px) { .article table { display: block; overflow-x: auto; } }

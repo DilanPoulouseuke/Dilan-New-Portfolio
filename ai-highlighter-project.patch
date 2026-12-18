@@ -1,0 +1,196 @@
+diff --git a/ai-highlighter.html b/ai-highlighter.html
+new file mode 100644
+index 0000000..1ed05a3
+--- /dev/null
++++ b/ai-highlighter.html
+@@ -0,0 +1,107 @@
++<!DOCTYPE html>
++<html lang="en" data-theme="dark">
++<head>
++	<meta charset="utf-8" />
++	<meta name="viewport" content="width=device-width, initial-scale=1" />
++	<title>AI Highlighter for LinkedIn | Dilan P</title>
++	<meta name="description" content="AI Highlighter for LinkedIn - a Chrome extension that highlights AI-written posts using local stylometry and an on-device neural detector. Nothing leaves your browser." />
++	<meta name="theme-color" content="#0d0e11" />
++	<meta property="og:title" content="Dilan P | Portfolio" />
++	<meta property="og:description" content="AI, web development, cloud, operating systems and data engineering projects." />
++	<meta property="og:type" content="website" />
++	<link rel="preconnect" href="https://fonts.googleapis.com" />
++	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
++	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" />
++	<link rel="stylesheet" href="assets/css/site.css" />
++	<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
++	<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
++	<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
++	<link rel="manifest" href="site.webmanifest" />
++	<script src="assets/js/site.js"></script>
++</head>
++<body>
++<header class="site-nav">
++		<div class="container">
++			<a class="brand" href="index.html">DILAN</a>
++			<ul class="nav-links">
++				<li><a href="index.html?open=about">About</a></li>
++				<li><a href="index.html?open=field">Field</a></li>
++				<li><a href="index.html?open=skills">Skills</a></li>
++				<li><a href="index.html?open=projects">Projects</a></li>
++				<li><a href="index.html?open=writing">Writing</a></li>
++				<li><a href="index.html?open=contact">Contact</a></li>
++				<li><button class="theme-toggle" type="button" aria-label="Switch theme"></button></li>
++			</ul>
++		</div>
++	</header>
++<main id="main"><section class="page-title"><div class="container"><p class="eyebrow">Project · Chrome extension</p><h1 style="font-size:clamp(2rem,5vw,3.2rem)">AI Highlighter for LinkedIn</h1></div></section>
++<section><div class="container article">
++<img src="images/ai-highlighter.png" alt="AI Highlighter extension icon" width="72" height="72" style="border-radius:16px;margin-bottom:1rem" />
++<p>A Manifest V3 Chrome extension that highlights AI-written posts and comments in orange while you scroll LinkedIn. Click the toolbar icon once to turn it on, click again to turn it off. There are no scores, panels or settings: the page just shows you which paragraphs read like machine writing.</p>
++<div class="tags"><span class="tag">JavaScript</span><span class="tag">Chrome MV3</span><span class="tag">Transformers.js</span><span class="tag">ONNX / WASM</span><span class="tag">NLP</span><span class="tag">Stylometry</span></div>
++<p style="display:flex;gap:.6rem;flex-wrap:wrap"><a class="btn primary" href="https://github.com/DilanPoulouseuke/AI-Detector">View source on GitHub</a><a class="btn" href="#how-it-works">How it works</a></p>
++
++<h2 id="problem">The problem</h2>
++<p>Feeds are filling up with templated, generated writing. Most detectors ask you to copy a post into a website, which is slow and sends the text to someone else's server. I wanted detection that happens in place, as you read, and never leaves the browser.</p>
++
++<h2 id="how-it-works">How it works: two-stage local detection</h2>
++<h3>Stage 1: instant stylometry (<code>text-analyzer.js</code>)</h3>
++<p>Pure JavaScript with no DOM or extension APIs. It runs in about a millisecond on every block of 20 or more words and scores nine weighted signals:</p>
++<table>
++<thead><tr><th>Signal</th><th>What it looks for</th><th>Weight</th></tr></thead>
++<tbody>
++<tr><td>Stock AI phrasing</td><td>Phrases like "delve", "tapestry" and "let that sink in", plus weaker buzzwords</td><td>25%</td></tr>
++<tr><td>Contrast and tricolon syntax</td><td>"Not X, it's Y" constructions and "A, B, and C" lists</td><td>16%</td></tr>
++<tr><td>Uniform sentence length</td><td>Low variation in sentence length, which humans rarely have</td><td>16%</td></tr>
++<tr><td>Abstract noun density</td><td>Clusters of words like "impact", "alignment" and "excellence"</td><td>11%</td></tr>
++<tr><td>Formal openers</td><td>Sentences starting "Moreover", "Furthermore" or a participle</td><td>10%</td></tr>
++<tr><td>Smooth lexical band</td><td>Root type-token ratio sitting in a suspiciously even range</td><td>6%</td></tr>
++<tr><td>Em dashes</td><td>Dash frequency per 100 words</td><td>6%</td></tr>
++<tr><td>Social-post template</td><td>Bullet emojis, hooks like "Agree?" and engagement closers</td><td>6%</td></tr>
++<tr><td>Low contractions</td><td>Long text that never says "it's" or "don't"</td><td>4%</td></tr>
++</tbody></table>
++<p>A <strong>human-grounding offset</strong> then subtracts points for concrete details, named people and places, casual speech and typos. That is what keeps ordinary posts from being flagged just because they use emojis or line breaks.</p>
++
++<h3>Stage 2: a neural detector running on-device (<code>offscreen.js</code>)</h3>
++<p>The extension runs <code>onnx-community/tmr-ai-text-detector-ONNX</code>, an 8-bit quantized RoBERTa classifier, through Transformers.js and WebAssembly inside a Chrome offscreen document. The model (about 120 MB) downloads once and is cached by the browser. Posts of 45 or more words go to the model, and shorter ones go too when stylometry already sees signals.</p>
++
++<h3>Combining the two</h3>
++<p>The final score is a weighted blend of the neural score and the stylometry score, and a paragraph is highlighted when the blend reaches 50 out of 100. If the model is still downloading, stylometry alone highlights immediately, so the extension works from the first click.</p>
++
++<h2 id="engineering">Engineering decisions</h2>
++<ul>
++<li><strong>Highlights without touching the page.</strong> It uses the CSS Custom Highlight API (<code>::highlight()</code>), so LinkedIn's layout, images and buttons stay untouched. A class-based fallback covers browsers without the API.</li>
++<li><strong>Scroll-aware scanning.</strong> Only blocks within about 1,500 px of the viewport are analysed. A MutationObserver and a throttled scroll listener catch new posts as the feed loads, with a per-sweep budget so scrolling stays smooth.</li>
++<li><strong>Caching at two levels.</strong> A WeakMap in the page remembers each block's result and re-scores only when its text changes. The background worker also caches the 300 most recent neural verdicts.</li>
++<li><strong>Avoiding false positives.</strong> It targets only post and comment text, and skips names, headlines, buttons, social counts, code, and pages like Jobs, Messaging and Settings.</li>
++<li><strong>Manifest V3 architecture.</strong> A service worker handles the toggle and badge, a content script does the DOM work, and an offscreen document hosts the WASM model because service workers can't run it directly.</li>
++<li><strong>Setup script.</strong> <code>setup.ps1</code> downloads the Transformers.js and ONNX Runtime files so the repo stays small.</li>
++</ul>
++
++<h2 id="privacy">Privacy</h2>
++<p>All analysis and model inference happen locally in the browser. No post text is sent to any detection server.</p>
++
++<h2 id="limits">Limits</h2>
++<p>AI detection is probabilistic, not proof. Posts under 20 words are skipped as too short to judge, and a polished human writer can still be flagged. Treat the orange highlight as a hint, not a verdict.</p>
++
++<h2 id="try-it">Try it</h2>
++<ol>
++<li>Clone the repo and run <code>.\setup.ps1</code> once in PowerShell.</li>
++<li>Open <code>chrome://extensions</code>, enable Developer mode and choose <strong>Load unpacked</strong>.</li>
++<li>Open linkedin.com, click the extension icon and scroll.</li>
++</ol>
++<p><a class="btn primary" href="https://github.com/DilanPoulouseuke/AI-Detector">Source on GitHub</a> <a class="btn" href="projects.html">All projects</a></p>
++</div></section></main>
++<footer class="site-footer">
++		<div class="container">
++			<span>&copy; DILAN 2026</span>
++			<ul class="socials">
++				<li><a href="https://github.com/Dilan-16/">GitHub</a></li>
++				<li><a href="https://www.linkedin.com/in/dilan-p-39496a1b6/">LinkedIn</a></li>
++				<li><a href="https://www.instagram.com/dilan_x_fernando/">Instagram</a></li>
++				<li><a href="https://hunterblog.netlify.app/">Blog</a></li>
++			</ul>
++		</div>
++	</footer>
++</body>
++</html>
+diff --git a/assets/css/site.css b/assets/css/site.css
+index f663949..639cc4d 100644
+--- a/assets/css/site.css
++++ b/assets/css/site.css
+@@ -160,3 +160,11 @@ textarea { min-height: 140px; resize: vertical; }
+ 	.reveal { opacity: 1; transform: none; transition: none; }
+ 	.card { transition: none; }
+ }
++
++/* Case-study tables and inline code */
++.article table { width: 100%; border-collapse: collapse; font-size: .92rem; margin: 1rem 0 1.4rem; }
++.article th, .article td { text-align: left; padding: .6rem .7rem; border-bottom: 1px solid var(--line); vertical-align: top; }
++.article th { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; }
++.article code { font: .88em ui-monospace, Menlo, Consolas, monospace; background: var(--bg-2); padding: .1em .4em; border-radius: 6px; }
++.article ol { padding-left: 1.3rem; }
++@media (max-width: 600px) { .article table { display: block; overflow-x: auto; } }
+diff --git a/images/ai-highlighter.png b/images/ai-highlighter.png
+new file mode 100644
+index 0000000000000000000000000000000000000000..edd56d811591483281cf8ffd76c32a8422de8726
+GIT binary patch
+literal 898
+zcmV-|1AY97P)<h;3K|Lk000e1NJLTq004jh004jp1^@s6!#-il0009?Nkl<Zc%1E<
+zL5>tL6vg^x9E4MIA`puf1M~>GDv94qZ0WBj^=$QS9uE-_5fPCc`TFJC_bW%gTi)cV
+zXu~LFm2iUyf|hLz5VTlB0H7rr0|YJ15Fltlh5$lKF#-r$1by`WDD?O#M|)TfJ$UNT
+zUY0<QoPM;QsnFxL9PMd1^q{Rrdm92hV*AnlZb6T?%h4V$L65fE(LUdT9&6X5z5W;U
+zNI&m?q2IY(1nI(e34-?gDUH$_W1v01WC!U@G0?t$V`upvp`}MgaDw=c(9+`~I7R%Q
+z(BdNkI92`=T0R=V>GGe@^05e%{|j3F@&J_oH*^5YB2fP4&;cxoAYFdj->(WFRsOE;
+ziHjgj{;UC$--ZQ{Hu8!g)8Dr=f>VcWdh7N9P-8Ymp!|>s$T!CY&^TiA`=jJv9gvpZ
+z{tX6jcmy#4G>x{?w?xRlG8!#;r|&U<fB?vE!UJd-YS-^F00ZFUHw`uW+sJp;1V9U&
+z`EBI)VF9!ZwEOoNfB_hQ0T_S*td!q0&<WpX00v+H24DaNU;t-+p8*)a`T*V?i56-A
+z0sjO-OP%#?^ji(!@b5B!!@mm)pmD6x-;?l725|WIR0WVS+D_ks25@CKdazgTKOz8s
+z1;)KU<s06TpA<mKfbH*(2%vey)^~3c06Avkn_~lL8?@=IH375?dly>ztpJjL1!fPN
+z{I+HC(|-kKjGgwL?E@G&`kmoNLkq78V1|GMXz4=&FoJu~;&01e8GsQOfDt4HU<6~R
+zl}`lF5W$sq)&@XDkQ&0BH&)6g14xQs)Ef<;EQA^Fs|z3{f|Vi6ep{9NqyT2du=-6^
+z0i;H7Cy0c1)W~lLAnAw*rUzgIxe+XpZv>eUER}Bn^CGATzzF6<P$S<6=0s2>-vGu(
+zP#3_%2!=*bC;tgOXye@pfcE_odeFwZ5&-S_Q|K{UZ<_!fMsPcVYWYv-F<b9n0nlFG
+zf*y0XqkUe29&MMSJ>G&Iul;C$L!d`&J=)uF=s{bK_B0iG-1MXUEP)<5^=L24p$AVn
+z+5-wbK7I85G0-9u9{?>y`61AP6dwXDOz}a`5|thTEmrYC(6W^thQj3~iWU(O5fS;o
+Y4<RYVw`URf9RL6T07*qoM6N<$g2BCw;Q#;t
+
+literal 0
+HcmV?d00001
+
+diff --git a/index.html b/index.html
+index 2bef1d6..bfd599e 100644
+--- a/index.html
++++ b/index.html
+@@ -85,6 +85,7 @@
+ 				<p class="eyebrow">04 · Projects</p>
+ 				<h2>What I've built</h2>
+ 				<div class="cards">
++					<div class="card"><h3><a href="ai-highlighter.html">AI Highlighter for LinkedIn</a></h3><p>Chrome extension that highlights AI-written posts using local stylometry and an on-device neural model. Nothing leaves your browser.</p><div class="tags"><span class="tag">Chrome MV3</span><span class="tag">ONNX</span><span class="tag">NLP</span></div><a href="https://github.com/DilanPoulouseuke/AI-Detector">GitHub →</a></div>
+ 					<div class="card"><h3><a href="projects.html#real-time-censoring">Real-time censoring</a></h3><p>Turns explicit streaming content into family-friendly viewing.</p><div class="tags"><span class="tag">vision</span><span class="tag">NLP</span></div></div>
+ 					<div class="card"><h3><a href="projects.html#emotion-tweet-detector">Emotion tweet detector</a></h3><p>Rates a tweet positive, negative or neutral.</p><div class="tags"><span class="tag">ML</span></div><a href="https://github.com/Dilan-16/">GitHub →</a></div>
+ 					<div class="card"><h3><a href="projects.html#personal-vpn">Personal VPN</a></h3><p>Self-hosted OpenVPN on AWS EC2.</p><div class="tags"><span class="tag">AWS</span><span class="tag">OpenVPN</span></div><a href="https://hunterblog.netlify.app/post/openvpn/">Write-up →</a></div>
+diff --git a/os.html b/os.html
+index 75361be..ffcd7e3 100644
+--- a/os.html
++++ b/os.html
+@@ -92,6 +92,7 @@
+ 				<h2>Projects</h2>
+ 				<p class="muted">"Don't be upset with the results you didn't get from the work you didn't do."</p>
+ 				<div class="cards">
++					<div class="card"><h3>AI Highlighter for LinkedIn</h3><p>Chrome extension that highlights AI-written posts using local stylometry and an on-device neural model. Nothing leaves your browser.</p><div class="tags"><span class="tag">Chrome MV3</span><span class="tag">ONNX</span><span class="tag">NLP</span></div><a href="ai-highlighter.html">Case study →</a></div>
+ 					<div class="card"><h3>Real-time censoring</h3><p>Streaming censor that turns explicit TV and movie content into family-friendly viewing.</p><div class="tags"><span class="tag">computer vision</span><span class="tag">NLP</span></div><a href="projects.html">Details →</a></div>
+ 					<div class="card"><h3>Emotion tweet detector</h3><p>ML model that rates a tweet as positive, negative or neutral.</p><div class="tags"><span class="tag">ML</span><span class="tag">NLP</span></div><a href="https://github.com/Dilan-16/">GitHub →</a></div>
+ 					<div class="card"><h3>Personal VPN</h3><p>Self-hosted OpenVPN on an AWS EC2 instance, no third-party provider.</p><div class="tags"><span class="tag">AWS EC2</span><span class="tag">OpenVPN</span></div><a href="https://hunterblog.netlify.app/post/openvpn/">Write-up →</a></div>
+diff --git a/projects.html b/projects.html
+index 9ccaf7b..ce2658a 100644
+--- a/projects.html
++++ b/projects.html
+@@ -58,6 +58,11 @@
+ 			<p><u>WORKING</u> : The process resembles Google's Teachable Machine. We provide the necessary tweet data to train the model, enabling it to recognize emotions in new tweets based on the patterns it learned from the training data.</p>
+ 			<p>More about it can be found on my github page, checkout and mess with it as much you like.</p>
+ 			
++			<h3 id="ai-highlighter">3. AI Highlighter for LinkedIn (Chrome extension)</h3>
++			<p>A Manifest V3 extension that highlights AI-written LinkedIn posts in orange as you scroll, using local stylometry plus an on-device RoBERTa detector, so no text ever leaves your browser.</p>
++			<p><u>WORKING</u> : Nine weighted linguistic signals score each paragraph instantly, a quantized ONNX model scores it more deeply, and the blend decides what gets highlighted.</p>
++			<p><a href="ai-highlighter.html">Read the full case study</a> or see the <a href="https://github.com/DilanPoulouseuke/AI-Detector">source on GitHub</a>.</p>
++
+ 			<h2>Web Development</h2>
+ 			
+ 			<p>Starting from creating a simple web page design with the help of HTML, CSS and javascript I have honed my skills in web development by learning through the development and deployment all on my own since 2017  </p>

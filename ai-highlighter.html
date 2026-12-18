@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>AI Highlighter for LinkedIn | Dilan P</title>
+	<meta name="description" content="AI Highlighter for LinkedIn - a Chrome extension that highlights AI-written posts using local stylometry and an on-device neural detector. Nothing leaves your browser." />
+	<meta name="theme-color" content="#0d0e11" />
+	<meta property="og:title" content="Dilan P | Portfolio" />
+	<meta property="og:description" content="AI, web development, cloud, operating systems and data engineering projects." />
+	<meta property="og:type" content="website" />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" />
+	<link rel="stylesheet" href="assets/css/site.css" />
+	<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+	<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+	<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+	<link rel="manifest" href="site.webmanifest" />
+	<script src="assets/js/site.js"></script>
+</head>
+<body>
+<header class="site-nav">
+		<div class="container">
+			<a class="brand" href="index.html">DILAN</a>
+			<ul class="nav-links">
+				<li><a href="index.html?open=about">About</a></li>
+				<li><a href="index.html?open=field">Field</a></li>
+				<li><a href="index.html?open=skills">Skills</a></li>
+				<li><a href="index.html?open=projects">Projects</a></li>
+				<li><a href="index.html?open=writing">Writing</a></li>
+				<li><a href="index.html?open=contact">Contact</a></li>
+				<li><button class="theme-toggle" type="button" aria-label="Switch theme"></button></li>
+			</ul>
+		</div>
+	</header>
+<main id="main"><section class="page-title"><div class="container"><p class="eyebrow">Project · Chrome extension</p><h1 style="font-size:clamp(2rem,5vw,3.2rem)">AI Highlighter for LinkedIn</h1></div></section>
+<section><div class="container article">
+<img src="images/ai-highlighter.png" alt="AI Highlighter extension icon" width="72" height="72" style="border-radius:16px;margin-bottom:1rem" />
+<p>A Manifest V3 Chrome extension that highlights AI-written posts and comments in orange while you scroll LinkedIn. Click the toolbar icon once to turn it on, click again to turn it off. There are no scores, panels or settings: the page just shows you which paragraphs read like machine writing.</p>
+<div class="tags"><span class="tag">JavaScript</span><span class="tag">Chrome MV3</span><span class="tag">Transformers.js</span><span class="tag">ONNX / WASM</span><span class="tag">NLP</span><span class="tag">Stylometry</span></div>
+<p style="display:flex;gap:.6rem;flex-wrap:wrap"><a class="btn primary" href="https://github.com/DilanPoulouseuke/AI-Detector">View source on GitHub</a><a class="btn" href="#how-it-works">How it works</a></p>
+
+<h2 id="problem">The problem</h2>
+<p>Feeds are filling up with templated, generated writing. Most detectors ask you to copy a post into a website, which is slow and sends the text to someone else's server. I wanted detection that happens in place, as you read, and never leaves the browser.</p>
+
+<h2 id="how-it-works">How it works: two-stage local detection</h2>
+<h3>Stage 1: instant stylometry (<code>text-analyzer.js</code>)</h3>
+<p>Pure JavaScript with no DOM or extension APIs. It runs in about a millisecond on every block of 20 or more words and scores nine weighted signals:</p>
+<table>
+<thead><tr><th>Signal</th><th>What it looks for</th><th>Weight</th></tr></thead>
+<tbody>
+<tr><td>Stock AI phrasing</td><td>Phrases like "delve", "tapestry" and "let that sink in", plus weaker buzzwords</td><td>25%</td></tr>
+<tr><td>Contrast and tricolon syntax</td><td>"Not X, it's Y" constructions and "A, B, and C" lists</td><td>16%</td></tr>
+<tr><td>Uniform sentence length</td><td>Low variation in sentence length, which humans rarely have</td><td>16%</td></tr>
+<tr><td>Abstract noun density</td><td>Clusters of words like "impact", "alignment" and "excellence"</td><td>11%</td></tr>
+<tr><td>Formal openers</td><td>Sentences starting "Moreover", "Furthermore" or a participle</td><td>10%</td></tr>
+<tr><td>Smooth lexical band</td><td>Root type-token ratio sitting in a suspiciously even range</td><td>6%</td></tr>
+<tr><td>Em dashes</td><td>Dash frequency per 100 words</td><td>6%</td></tr>
+<tr><td>Social-post template</td><td>Bullet emojis, hooks like "Agree?" and engagement closers</td><td>6%</td></tr>
+<tr><td>Low contractions</td><td>Long text that never says "it's" or "don't"</td><td>4%</td></tr>
+</tbody></table>
+<p>A <strong>human-grounding offset</strong> then subtracts points for concrete details, named people and places, casual speech and typos. That is what keeps ordinary posts from being flagged just because they use emojis or line breaks.</p>
+
+<h3>Stage 2: a neural detector running on-device (<code>offscreen.js</code>)</h3>
+<p>The extension runs <code>onnx-community/tmr-ai-text-detector-ONNX</code>, an 8-bit quantized RoBERTa classifier, through Transformers.js and WebAssembly inside a Chrome offscreen document. The model (about 120 MB) downloads once and is cached by the browser. Posts of 45 or more words go to the model, and shorter ones go too when stylometry already sees signals.</p>
+
+<h3>Combining the two</h3>
+<p>The final score is a weighted blend of the neural score and the stylometry score, and a paragraph is highlighted when the blend reaches 50 out of 100. If the model is still downloading, stylometry alone highlights immediately, so the extension works from the first click.</p>
+
+<h2 id="engineering">Engineering decisions</h2>
+<ul>
+<li><strong>Highlights without touching the page.</strong> It uses the CSS Custom Highlight API (<code>::highlight()</code>), so LinkedIn's layout, images and buttons stay untouched. A class-based fallback covers browsers without the API.</li>
+<li><strong>Scroll-aware scanning.</strong> Only blocks within about 1,500 px of the viewport are analysed. A MutationObserver and a throttled scroll listener catch new posts as the feed loads, with a per-sweep budget so scrolling stays smooth.</li>
+<li><strong>Caching at two levels.</strong> A WeakMap in the page remembers each block's result and re-scores only when its text changes. The background worker also caches the 300 most recent neural verdicts.</li>
+<li><strong>Avoiding false positives.</strong> It targets only post and comment text, and skips names, headlines, buttons, social counts, code, and pages like Jobs, Messaging and Settings.</li>
+<li><strong>Manifest V3 architecture.</strong> A service worker handles the toggle and badge, a content script does the DOM work, and an offscreen document hosts the WASM model because service workers can't run it directly.</li>
+<li><strong>Setup script.</strong> <code>setup.ps1</code> downloads the Transformers.js and ONNX Runtime files so the repo stays small.</li>
+</ul>
+
+<h2 id="privacy">Privacy</h2>
+<p>All analysis and model inference happen locally in the browser. No post text is sent to any detection server.</p>
+
+<h2 id="limits">Limits</h2>
+<p>AI detection is probabilistic, not proof. Posts under 20 words are skipped as too short to judge, and a polished human writer can still be flagged. Treat the orange highlight as a hint, not a verdict.</p>
+
+<h2 id="try-it">Try it</h2>
+<ol>
+<li>Clone the repo and run <code>.\setup.ps1</code> once in PowerShell.</li>
+<li>Open <code>chrome://extensions</code>, enable Developer mode and choose <strong>Load unpacked</strong>.</li>
+<li>Open linkedin.com, click the extension icon and scroll.</li>
+</ol>
+<p><a class="btn primary" href="https://github.com/DilanPoulouseuke/AI-Detector">Source on GitHub</a> <a class="btn" href="projects.html">All projects</a></p>
+</div></section></main>
+<footer class="site-footer">
+		<div class="container">
+			<span>&copy; DILAN 2026</span>
+			<ul class="socials">
+				<li><a href="https://github.com/Dilan-16/">GitHub</a></li>
+				<li><a href="https://www.linkedin.com/in/dilan-p-39496a1b6/">LinkedIn</a></li>
+				<li><a href="https://www.instagram.com/dilan_x_fernando/">Instagram</a></li>
+				<li><a href="https://hunterblog.netlify.app/">Blog</a></li>
+			</ul>
+		</div>
+	</footer>
+</body>
+</html>
