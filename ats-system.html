@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>ATS Resume Analyzer | Dilan P</title>
+	<meta name="description" content="ATS Resume Analyzer - an offline-first Flask web app that scores resumes against job descriptions, checks PDF/DOCX layout safety, and exports tailored resumes in their original format with optional AI editing." />
+	<meta name="theme-color" content="#0d0e11" />
+	<meta property="og:title" content="Dilan P | Portfolio" />
+	<meta property="og:description" content="AI, web development, cloud, operating systems and data engineering projects." />
+	<meta property="og:type" content="website" />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" />
+	<link rel="stylesheet" href="assets/css/site.css" />
+	<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+	<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+	<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+	<link rel="manifest" href="site.webmanifest" />
+	<script src="assets/js/site.js"></script>
+</head>
+<body>
+<header class="site-nav">
+		<div class="container">
+			<a class="brand" href="index.html">DILAN</a>
+			<ul class="nav-links">
+				<li><a href="index.html?open=about">About</a></li>
+				<li><a href="index.html?open=field">Field</a></li>
+				<li><a href="index.html?open=skills">Skills</a></li>
+				<li><a href="index.html?open=projects">Projects</a></li>
+				<li><a href="index.html?open=writing">Writing</a></li>
+				<li><a href="index.html?open=contact">Contact</a></li>
+				<li><button class="theme-toggle" type="button" aria-label="Switch theme"></button></li>
+			</ul>
+		</div>
+	</header>
+<main id="main"><section class="page-title"><div class="container"><p class="eyebrow">Project · Full-stack web app</p><h1 style="font-size:clamp(2rem,5vw,3.2rem)">ATS Resume Analyzer</h1></div></section>
+<section><div class="container article">
+<img src="images/ats-system.svg" alt="ATS Resume Analyzer icon" width="72" height="72" style="border-radius:16px;margin-bottom:1rem" />
+<p>A Flask web application that analyzes a resume (<code>PDF</code>, <code>DOCX</code>, or <code>TXT</code>) against a job description to produce a transparent 0–100 ATS score, gap analysis, inline keyword highlighting, and layout safety checks. It exports your tailored resume back in its original format—or generates a clean single-column ATS-safe DOCX fallback for complex PDFs. It runs 100% offline by default, with optional AI-assisted tailoring via Gemini or any OpenAI-compatible endpoint.</p>
+<div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">PyMuPDF</span><span class="tag">python-docx</span><span class="tag">scikit-learn</span><span class="tag">Gemini API</span><span class="tag">Docker</span></div>
+<p style="display:flex;gap:.6rem;flex-wrap:wrap"><a class="btn primary" href="https://github.com/DilanPoulouseuke/ATS-System">View source on GitHub</a><a class="btn" href="#how-it-works">How it works</a></p>
+
+<h2 id="problem">The problem</h2>
+<p>Most ATS checkers act like black boxes that return a single opaque number, nag you to buy a rewrite, and force you to rebuild your resume from scratch. I wanted a tool that shows exactly where every point comes from, flags layout traps before you apply, and edits your actual PDF or DOCX in place while keeping its design intact.</p>
+
+<h2 id="how-it-works">How it works: explainable 100-point scoring</h2>
+<p>Every point in the score maps to a visible check in <code>ats_core/scoring.py</code>. Checks that don't apply to a given job description are dropped and the remaining weights are re-normalised:</p>
+<table>
+<thead><tr><th>Check</th><th>What it evaluates</th><th>Weight</th></tr></thead>
+<tbody>
+<tr><td>Hard skills</td><td>Role-pack skill matching (<code>software</code>, <code>data</code>, <code>product</code>, <code>marketing</code>, <code>finance</code>) plus custom skills</td><td>35 pts</td></tr>
+<tr><td>Keyword coverage</td><td>Non-boilerplate job-description terms found in the resume</td><td>25 pts</td></tr>
+<tr><td>Text similarity</td><td>TF-IDF cosine similarity between resume and job description</td><td>10 pts</td></tr>
+<tr><td>Sections</td><td>Presence of standard resume sections like Experience, Skills, and Education</td><td>10 pts</td></tr>
+<tr><td>Formatting &amp; contact</td><td>Email, phone, links, and ATS-parseable structure checks</td><td>10 pts</td></tr>
+<tr><td>Soft skills</td><td>Relevant soft skills backed by resume text</td><td>5 pts</td></tr>
+<tr><td>Writing quality</td><td>Action verbs, bullet conciseness, and quantified impact cues</td><td>5 pts</td></tr>
+</tbody></table>
+<p>Experience years, degree match, Skills-only flags, and PDF/DOCX layout diagnostics appear alongside the score as non-penalising insights, paired with an XSS-safe inline JD keyword highlighter.</p>
+
+<h2 id="features">Key engineering details</h2>
+<ul>
+<li><strong>Layout-preserving PDF &amp; DOCX exports (<code>ats_core/export.py</code>).</strong> Analyzes PDF design before editing, shows per-bullet editability badges, reuses embedded fonts with safe word spacing, matches tinted backgrounds and dividers in two-column layouts, and handles multi-span bullet prefixes. When a PDF is too complex to edit safely, it exports a clean single-column, zero-table ATS-safe <code>.docx</code> fallback.</li>
+<li><strong>Exact server-side re-scoring.</strong> Live before/after score preview and a one-click <em>Re-analyze edits</em> comparison report so every tweak is measured by the same scoring engine.</li>
+<li><strong>Optional AI tailoring (<code>ats_core/ai_editor.py</code>).</strong> Stays completely offline unless configured via environment variables or <code>.env</code>. With Gemini (<code>google-genai</code>) or an OpenAI-compatible endpoint (including local Ollama/LM Studio), it suggests factual bullet rewrites, summary tailoring, and gap coaching inside a reviewable diff—strictly forbidden from inventing employers, dates, degrees, or metrics.</li>
+<li><strong>Fast cold starts &amp; deployment.</strong> Lazy-loads <code>scikit-learn</code> with built-in stop words to avoid startup timeouts, exposes <code>/healthz</code>, ships with a <code>Dockerfile</code> and <code>render.yaml</code> for Render, and includes Windows launcher scripts (<code>start.bat</code>, <code>stop.bat</code>, <code>test.bat</code>).</li>
+<li><strong>JSON API &amp; test suite.</strong> Exposes offline endpoints (<code>/api/skills</code>, <code>/api/analyze</code>, <code>/api/tailor/&lt;token&gt;</code>) and optional AI endpoints (<code>/api/ai/status</code>, <code>/api/auto-edit/&lt;token&gt;</code>, <code>/api/ai/summary/&lt;token&gt;</code>, <code>/api/ai/gap-coach/&lt;token&gt;</code>), backed by 51 automated <code>pytest</code> tests.</li>
+</ul>
+
+<h2 id="privacy">Security &amp; privacy</h2>
+<p>Uploaded resumes are parsed from a temporary file deleted immediately after extraction, and analysis artifacts auto-expire after one hour. CSRF protection and strict security headers (<code>CSP</code>, <code>X-Content-Type-Options</code>, <code>X-Frame-Options</code>, <code>Referrer-Policy</code>) are enabled by default. When Gemini mode is enabled, requests set <code>store=False</code> so resumes are not retained by the API.</p>
+
+<h2 id="run-it">Run it locally</h2>
+<ol>
+<li>Clone the repo and install dependencies with <code>pip install -r requirements.txt</code>.</li>
+<li>Start the app with <code>SECRET_KEY=change-me python app.py</code> (or double-click <code>start.bat</code> on Windows, or run the included Docker image).</li>
+<li>Optionally set <code>GEMINI_API_KEY</code> (or <code>OPENAI_BASE_URL</code> / <code>OPENAI_MODEL</code>) in <code>.env</code> to enable Automatic AI editing.</li>
+</ol>
+<p><a class="btn primary" href="https://github.com/DilanPoulouseuke/ATS-System">Source on GitHub</a> <a class="btn" href="projects.html">All projects</a></p>
+</div></section></main>
+<footer class="site-footer">
+		<div class="container">
+			<span>&copy; DILAN 2026</span>
+			<ul class="socials">
+				<li><a href="https://github.com/Dilan-16/">GitHub</a></li>
+				<li><a href="https://www.linkedin.com/in/dilan-p-39496a1b6/">LinkedIn</a></li>
+				<li><a href="https://www.instagram.com/dilan_x_fernando/">Instagram</a></li>
+				<li><a href="https://hunterblog.netlify.app/">Blog</a></li>
+			</ul>
+		</div>
+	</footer>
+</body>
+</html>
