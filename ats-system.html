@@ -39,7 +39,7 @@
 <img src="images/ats-system.svg" alt="ATS Resume Analyzer icon" width="72" height="72" style="border-radius:16px;margin-bottom:1rem" />
 <p>A Flask web application that analyzes a resume (<code>PDF</code>, <code>DOCX</code>, or <code>TXT</code>) against a job description to produce a transparent 0–100 ATS score, gap analysis, inline keyword highlighting, and layout safety checks. It exports your tailored resume back in its original format—or generates a clean single-column ATS-safe DOCX fallback for complex PDFs. It runs 100% offline by default, with optional AI-assisted tailoring via Gemini or any OpenAI-compatible endpoint.</p>
 <div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">PyMuPDF</span><span class="tag">python-docx</span><span class="tag">scikit-learn</span><span class="tag">Gemini API</span><span class="tag">Docker</span></div>
-<p style="display:flex;gap:.6rem;flex-wrap:wrap"><a class="btn primary" href="https://github.com/DilanPoulouseuke/ATS-System">View source on GitHub</a><a class="btn" href="#how-it-works">How it works</a></p>
+<p style="display:flex;gap:.6rem;flex-wrap:wrap"><a class="btn primary" href="https://ats-resume-analyzer-qhho.onrender.com/">Open live site</a><a class="btn" href="https://github.com/DilanPoulouseuke/ATS-System">View source on GitHub</a><a class="btn" href="#how-it-works">How it works</a></p>
 
 <h2 id="problem">The problem</h2>
 <p>Most ATS checkers act like black boxes that return a single opaque number, nag you to buy a rewrite, and force you to rebuild your resume from scratch. I wanted a tool that shows exactly where every point comes from, flags layout traps before you apply, and edits your actual PDF or DOCX in place while keeping its design intact.</p>
@@ -77,7 +77,7 @@
 <li>Start the app with <code>SECRET_KEY=change-me python app.py</code> (or double-click <code>start.bat</code> on Windows, or run the included Docker image).</li>
 <li>Optionally set <code>GEMINI_API_KEY</code> (or <code>OPENAI_BASE_URL</code> / <code>OPENAI_MODEL</code>) in <code>.env</code> to enable Automatic AI editing.</li>
 </ol>
-<p><a class="btn primary" href="https://github.com/DilanPoulouseuke/ATS-System">Source on GitHub</a> <a class="btn" href="projects.html">All projects</a></p>
+<p><a class="btn primary" href="https://ats-resume-analyzer-qhho.onrender.com/">Open live site</a> <a class="btn" href="https://github.com/DilanPoulouseuke/ATS-System">Source on GitHub</a> <a class="btn" href="projects.html">All projects</a></p>
 </div></section></main>
 <footer class="site-footer">
 		<div class="container">
