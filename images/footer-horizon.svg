@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 420" width="1600" height="420" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#061a3e"/>
+      <stop offset="48%" stop-color="#082352"/>
+      <stop offset="100%" stop-color="#0e3778"/>
+    </linearGradient>
+    <radialGradient id="planetGlow" cx="74%" cy="94%" r="38%">
+      <stop offset="0%" stop-color="#9bd7f5" stop-opacity="0.48"/>
+      <stop offset="35%" stop-color="#4e8ed4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#061a3e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="planetRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4efe1" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#9bd7f5" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#1d4f99" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="plain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#082352"/>
+      <stop offset="100%" stop-color="#051738"/>
+    </linearGradient>
+    <linearGradient id="creamTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf5e8"/>
+      <stop offset="65%" stop-color="#ebe3ce"/>
+      <stop offset="100%" stop-color="#cfe0f2"/>
+    </linearGradient>
+    <linearGradient id="iceShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9fc4e8"/>
+      <stop offset="100%" stop-color="#3c6ea8"/>
+    </linearGradient>
+    <linearGradient id="ridgeBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a488c"/>
+      <stop offset="100%" stop-color="#092456"/>
+    </linearGradient>
+    <linearGradient id="topFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#061a3e" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#061a3e" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="nebulaLeft" cx="18%" cy="45%" r="32%">
+      <stop offset="0%" stop-color="#2a62b5" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#061a3e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Sky base -->
+  <rect width="1600" height="420" fill="url(#sky)"/>
+  <rect width="1600" height="420" fill="url(#nebulaLeft)"/>
+  <rect width="1600" height="420" fill="url(#planetGlow)"/>
+
+  <!-- Subtle starry dust in middle-lower sky -->
+  <g fill="#f4efe1">
+    <circle cx="96" cy="96" r="1.1" opacity="0.55"/>
+    <circle cx="158" cy="148" r="0.9" opacity="0.45"/>
+    <circle cx="242" cy="82" r="1.2" opacity="0.6"/>
+    <circle cx="318" cy="132" r="0.8" opacity="0.4"/>
+    <circle cx="404" cy="106" r="1.0" opacity="0.55"/>
+    <circle cx="478" cy="68" r="0.9" opacity="0.4"/>
+    <circle cx="536" cy="152" r="1.3" opacity="0.68"/>
+    <circle cx="614" cy="112" r="0.85" opacity="0.48"/>
+    <circle cx="688" cy="88" r="1.1" opacity="0.55"/>
+    <circle cx="764" cy="138" r="1.0" opacity="0.6"/>
+    <circle cx="842" cy="94" r="1.4" opacity="0.72"/>
+    <circle cx="914" cy="144" r="0.9" opacity="0.48"/>
+    <circle cx="984" cy="76" r="1.0" opacity="0.52"/>
+    <circle cx="1056" cy="118" r="1.1" opacity="0.58"/>
+    <circle cx="1138" cy="72" r="0.9" opacity="0.45"/>
+    <circle cx="1226" cy="104" r="1.2" opacity="0.65"/>
+    <circle cx="1312" cy="64" r="0.95" opacity="0.5"/>
+    <circle cx="1394" cy="116" r="1.1" opacity="0.6"/>
+    <circle cx="1482" cy="86" r="1.3" opacity="0.7"/>
+    <circle cx="1548" cy="140" r="0.9" opacity="0.48"/>
+    <circle cx="72" cy="176" r="0.8" opacity="0.45"/>
+    <circle cx="196" cy="196" r="1.0" opacity="0.55"/>
+    <circle cx="364" cy="186" r="1.2" opacity="0.62"/>
+    <circle cx="468" cy="204" r="0.9" opacity="0.5"/>
+    <circle cx="592" cy="184" r="1.0" opacity="0.58"/>
+    <circle cx="718" cy="176" r="1.3" opacity="0.66"/>
+    <circle cx="808" cy="202" r="0.85" opacity="0.48"/>
+    <circle cx="944" cy="192" r="1.1" opacity="0.6"/>
+    <circle cx="1096" cy="170" r="0.95" opacity="0.52"/>
+    <circle cx="1282" cy="154" r="1.0" opacity="0.56"/>
+    <circle cx="1438" cy="172" r="1.25" opacity="0.68"/>
+    <circle cx="1564" cy="198" r="0.9" opacity="0.5"/>
+    <circle cx="642" cy="222" r="0.8" opacity="0.45"/>
+    <circle cx="876" cy="220" r="1.0" opacity="0.55"/>
+    <circle cx="1008" cy="212" r="0.9" opacity="0.5"/>
+  </g>
+  <!-- Crisp pale-blue stars -->
+  <g fill="#9bd7f5">
+    <circle cx="128" cy="120" r="1.5" opacity="0.7"/>
+    <circle cx="446" cy="144" r="1.6" opacity="0.72"/>
+    <circle cx="732" cy="108" r="1.5" opacity="0.68"/>
+    <circle cx="1032" cy="162" r="1.4" opacity="0.65"/>
+    <circle cx="1352" cy="138" r="1.6" opacity="0.75"/>
+    <circle cx="1518" cy="168" r="1.2" opacity="0.6"/>
+  </g>
+  <!-- Four-point editorial twinkle stars -->
+  <g fill="#f4efe1" opacity="0.9">
+    <path d="M536 122 L538 128 L544 130 L538 132 L536 138 L534 132 L528 130 L534 128 Z"/>
+    <path d="M842 66 L843.6 71 L848.6 72.6 L843.6 74.2 L842 79.2 L840.4 74.2 L835.4 72.6 L840.4 71 Z" opacity="0.78"/>
+    <path d="M1226 78 L1228 84 L1234 86 L1228 88 L1226 94 L1224 88 L1218 86 L1224 84 Z" opacity="0.86"/>
+    <path d="M294 156 L295.5 160.5 L300 162 L295.5 163.5 L294 168 L292.5 163.5 L288 162 L292.5 160.5 Z" opacity="0.75"/>
+  </g>
+
+  <!-- Faint crescent shooting star -->
+  <g opacity="0.75">
+    <line x1="654" y1="68" x2="736" y2="96" stroke="#9bd7f5" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45"/>
+    <circle cx="737" cy="96.5" r="2" fill="#f4efe1"/>
+  </g>
+
+  <!-- Distant ringed planet (small, balanced upper-right) -->
+  <g transform="translate(1158, 126) rotate(-14)">
+    <ellipse cx="0" cy="0" rx="44" ry="9" fill="none" stroke="#9bd7f5" stroke-width="2.2" opacity="0.48"/>
+    <circle cx="0" cy="0" r="19" fill="#0d2f6b"/>
+    <path d="M -13 -14 A 19 19 0 0 1 18 4 A 22 22 0 0 0 -13 -14 Z" fill="#f4efe1" opacity="0.88"/>
+    <path d="M -44 0 A 44 9 0 0 0 44 0" fill="none" stroke="#f4efe1" stroke-width="2.2" opacity="0.78"/>
+  </g>
+
+  <!-- Curved planetary limb / atmospheric glow on lower right horizon -->
+  <g>
+    <path d="M 760 282 Q 1180 156 1600 248 L 1600 290 L 760 290 Z" fill="url(#planetRim)" opacity="0.16"/>
+    <path d="M 810 272 Q 1180 170 1600 248" fill="none" stroke="#9bd7f5" stroke-width="2.2" opacity="0.52"/>
+    <path d="M 860 264 Q 1180 177 1560 242" fill="none" stroke="#f4efe1" stroke-width="1.2" opacity="0.55"/>
+  </g>
+
+  <!-- Far distant mountain / crater silhouette range -->
+  <path d="M0 248 L52 228 L98 236 L148 212 L208 230 L268 202 L326 226 L382 216 L432 238 L496 228 L560 244 L616 232 L680 242 L746 218 L792 226 L846 246 L904 240 L962 248 L1030 236 L1096 244 L1158 230 L1218 242 L1272 228 L1312 192 L1348 186 L1392 214 L1448 206 L1510 226 L1560 218 L1600 230 L1600 275 L0 275 Z" fill="url(#ridgeBack)"/>
+
+  <!-- Moonlit far ridge cream highlights (matches editorial woodcut look!) -->
+  <g fill="#f4efe1" opacity="0.92">
+    <path d="M148 212 L208 230 L192 236 L154 226 Z"/>
+    <path d="M268 202 L326 226 L300 232 L272 216 Z"/>
+    <path d="M746 218 L792 226 L776 238 L748 230 Z"/>
+    <path d="M1312 192 L1348 186 L1392 214 L1366 224 L1338 206 Z"/>
+    <path d="M1448 206 L1510 226 L1486 234 L1452 220 Z"/>
+    <path d="M52 228 L98 236 L82 244 L50 236 Z" opacity="0.72"/>
+  </g>
+  <g fill="#9bd7f5" opacity="0.52">
+    <path d="M1348 186 L1338 206 L1318 232 L1304 252 L1312 192 Z"/>
+    <path d="M1448 206 L1442 232 L1420 250 L1410 226 Z"/>
+    <path d="M268 202 L254 228 L234 244 L240 218 Z"/>
+  </g>
+
+  <!-- Midground wide horizon basin (dark cosmic sea / obsidian lunar plain) -->
+  <rect x="0" y="268" width="1600" height="152" fill="url(#plain)"/>
+
+  <!-- Crisp glowing moonlight ripples / reflective ridges across the plain -->
+  <g fill="#f4efe1">
+    <rect x="598" y="279" width="76" height="2" rx="1" opacity="0.48"/>
+    <rect x="742" y="285" width="118" height="2.2" rx="1.1" opacity="0.58"/>
+    <rect x="928" y="280" width="84" height="1.8" rx="0.9" opacity="0.5"/>
+    <rect x="1084" y="290" width="132" height="2.4" rx="1.2" opacity="0.62"/>
+    <rect x="1296" y="283" width="72" height="1.8" rx="0.9" opacity="0.44"/>
+    <rect x="492" y="299" width="96" height="2.4" rx="1.2" opacity="0.5"/>
+    <rect x="658" y="309" width="138" height="2.6" rx="1.3" opacity="0.6"/>
+    <rect x="878" y="305" width="68" height="2" rx="1" opacity="0.42"/>
+    <rect x="1188" y="313" width="146" height="2.6" rx="1.3" opacity="0.54"/>
+    <rect x="580" y="328" width="92" height="2.4" rx="1.2" opacity="0.48"/>
+    <rect x="786" y="335" width="104" height="2.5" rx="1.25" opacity="0.45"/>
+    <rect x="1032" y="344" width="64" height="2" rx="1" opacity="0.38"/>
+  </g>
+  <g fill="#9bd7f5" opacity="0.42">
+    <rect x="676" y="294" width="62" height="1.8" rx="0.9"/>
+    <rect x="984" y="321" width="98" height="2" rx="1"/>
+    <rect x="1152" y="302" width="48" height="1.8" rx="0.9"/>
+    <rect x="748" y="350" width="80" height="2" rx="1"/>
+    <rect x="1220" y="331" width="58" height="1.8" rx="0.9"/>
+  </g>
+
+  <!-- Layered low lunar shoals / islands in mid-right basin -->
+  <g>
+    <path d="M846 344 Q882 332 938 334 Q992 332 1030 345 Q962 352 846 344 Z" fill="url(#creamTop)"/>
+    <path d="M846 344 Q962 352 1030 345 L1022 356 Q952 364 854 355 Z" fill="#234e8a"/>
+    <path d="M1054 368 Q1112 349 1192 353 Q1268 349 1322 369 Q1222 380 1054 368 Z" fill="url(#creamTop)"/>
+    <path d="M1054 368 Q1222 380 1322 369 L1312 386 Q1210 398 1064 385 Z" fill="#183f78"/>
+    <path d="M1118 354 Q1162 349 1206 355 Q1166 362 1118 354 Z" fill="#d5e5f6"/>
+    <path d="M1244 374 L1322 369 L1312 386 L1238 391 Z" fill="#0d2c62"/>
+  </g>
+
+  <!-- Distant secondary right ridge bank -->
+  <g>
+    <path d="M1336 334 L1418 320 L1494 328 L1564 316 L1600 324 L1600 420 L1274 420 L1292 384 L1328 364 Z" fill="url(#creamTop)"/>
+    <path d="M1336 334 L1390 342 L1344 374 L1292 384 L1328 364 Z" fill="url(#iceShade)"/>
+    <path d="M1418 320 L1464 344 L1432 368 L1390 342 Z" fill="#9fc4e8"/>
+    <path d="M1494 328 L1542 356 L1510 388 L1456 376 Z" fill="#7faad9" opacity="0.72"/>
+    <path d="M1274 420 L1328 394 L1382 404 L1448 390 L1528 408 L1600 398 L1600 420 Z" fill="#0a2658"/>
+  </g>
+
+  <!-- Foreground sweeping moonlit left ridge (anchoring our stargazer composition) -->
+  <g>
+    <!-- Main bright snow/moon-dust contour -->
+    <path d="M0 322 L54 310 L118 324 L188 308 L266 320 L348 332 L434 324 L506 338 L592 350 L684 366 L782 374 L868 386 L972 400 L1088 420 L0 420 Z" fill="url(#creamTop)"/>
+    <!-- Crisp comic/editorial shadow planes on ridge -->
+    <path d="M0 346 L68 334 L126 350 L74 378 L0 368 Z" fill="#89b1dc"/>
+    <path d="M136 328 L194 338 L164 368 L118 352 Z" fill="#b7d0ea"/>
+    <path d="M214 352 L318 342 L386 356 L302 384 L198 370 Z" fill="#9ac0e6"/>
+    <path d="M402 344 L486 352 L560 374 L470 392 L374 370 Z" fill="#8ab2dd"/>
+    <path d="M604 372 L704 378 L774 398 L652 408 L576 388 Z" fill="#92b9e2"/>
+    <path d="M846 392 L958 402 L1068 420 L822 420 Z" fill="#7aa6d6"/>
+    <!-- Deep ink crevices -->
+    <path d="M0 384 L96 376 L154 396 L248 384 L322 408 L408 398 L496 420 L0 420 Z" fill="#0b285c"/>
+    <path d="M518 404 L622 410 L718 420 L488 420 Z" fill="#0b285c" opacity="0.88"/>
+  </g>
+
+  <!-- Ground shadows beneath figures -->
+  <ellipse cx="222" cy="342" rx="30" ry="5" fill="#0b285c" opacity="0.4"/>
+  <ellipse cx="322" cy="348" rx="22" ry="4.5" fill="#0b285c" opacity="0.36"/>
+  <ellipse cx="446" cy="338" rx="18" ry="3.5" fill="#0b285c" opacity="0.36"/>
+
+  <!-- Primary lone astronaut / stargazer (focal anchor on left ridge!) -->
+  <g transform="translate(222, 232)">
+    <!-- backpack -->
+    <rect x="-20" y="28" width="18" height="36" rx="5" fill="#061a3e"/>
+    <rect x="-16" y="34" width="6" height="20" rx="2" fill="#2c5894"/>
+    <!-- tiny antenna -->
+    <line x1="-15" y1="28" x2="-17" y2="8" stroke="#f4efe1" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="-17" cy="6" r="2.2" fill="#9bd7f5"/>
+    <!-- legs -->
+    <path d="M-4 64 L-10 104 L1 106 L4 72 L9 107 L20 106 L14 64 Z" fill="#061a3e"/>
+    <path d="M-1 64 L-6 102 L-1 102 L4 68 Z" fill="#f4efe1" opacity="0.92"/>
+    <path d="M10 64 L14 100 L19 100 L14 64 Z" fill="#9bd7f5" opacity="0.48"/>
+    <!-- torso -->
+    <path d="M-8 25 Q6 19 18 28 L19 66 L-8 66 Z" fill="#f4efe1" stroke="#061a3e" stroke-width="2.4"/>
+    <path d="M-6 27 Q0 42 -5 64 L5 64 Q7 42 5 26 Z" fill="#0d2c62" opacity="0.16"/>
+    <!-- arm gently gesturing outward -->
+    <path d="M15 32 Q27 42 22 57 L14 55 Q17 44 10 36 Z" fill="#f4efe1" stroke="#061a3e" stroke-width="2"/>
+    <!-- helmet -->
+    <circle cx="6" cy="10" r="14" fill="#f4efe1" stroke="#061a3e" stroke-width="2.4"/>
+    <!-- dark visor catching moonlight -->
+    <path d="M8 2 Q20 4 19 14 Q14 19 7 15 Q4 8 8 2 Z" fill="#061a3e"/>
+    <path d="M10 5 Q15 6 16 10" fill="none" stroke="#9bd7f5" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Companion figure standing beside looking at the horizon -->
+  <g transform="translate(322, 260) scale(0.84)">
+    <rect x="-16" y="24" width="14" height="30" rx="4" fill="#061a3e"/>
+    <path d="M-3 54 L-8 96 L2 96 L4 64 L10 97 L18 96 L12 54 Z" fill="#061a3e"/>
+    <path d="M-7 22 Q5 17 15 24 L15 56 L-6 56 Z" fill="#061a3e"/>
+    <path d="M6 21 Q14 23 15 52 L9 52 Q9 32 6 21 Z" fill="#f4efe1"/>
+    <circle cx="5" cy="9" r="12" fill="#f4efe1" stroke="#061a3e" stroke-width="2.2"/>
+    <path d="M7 2 Q17 5 16 14 Q11 17 6 13 Q4 7 7 2 Z" fill="#061a3e"/>
+  </g>
+
+  <!-- Minimalist tripod telescope aimed at the ringed planet -->
+  <g transform="translate(446, 294)">
+    <line x1="0" y1="0" x2="-14" y2="42" stroke="#061a3e" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="12" y2="42" stroke="#061a3e" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="0" y2="40" stroke="#061a3e" stroke-width="2" stroke-linecap="round"/>
+    <g transform="rotate(-22)">
+      <rect x="-12" y="-6" width="38" height="9" rx="3" fill="#061a3e"/>
+      <rect x="-10" y="-5" width="34" height="3" rx="1.5" fill="#f4efe1"/>
+      <rect x="24" y="-7.5" width="5" height="12" rx="1.5" fill="#9bd7f5"/>
+    </g>
+  </g>
+
+  <!-- Top seamless fade into footer background (#061a3e) -->
+  <rect width="1600" height="72" fill="url(#topFade)"/>
+</svg>
